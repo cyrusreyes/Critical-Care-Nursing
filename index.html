@@ -5764,115 +5764,211 @@ topic: 'ecg',
 
         // Hemodynamics
         //
-    
-    let currentQuestions = [];
+    // --- QUIZ STATE VARIABLES ---
+let currentQuestions = [];
     let currentIndex = 0;
-    let score = 0;
-    let timerInterval;
-    let secondsElapsed = 0;
     let currentModuleTitle = '';
+    let score = 0;
+    let isAnswered = false;
+    let selectedSATA = [];
+    let timerInterval = null;
+    let secondsElapsed = 0;
 
-    // Shuffler Utility
-    function shuffle(array) {
-        let currentIndex = array.length, randomIndex;
-        while (currentIndex !== 0) {
-            randomIndex = Math.floor(Math.random() * currentIndex);
-            currentIndex--;
-            [array[currentIndex], array[randomIndex]] = [array[randomIndex], array[currentIndex]];
+    // Load history on page open
+    window.addEventListener('DOMContentLoaded', renderHistory);
+
+    // --- START QUIZ ---
+    function startQuiz(topicKey, moduleTitle) {
+        currentQuestions = allQuestions
+            .filter(item => item.topic === topicKey)
+            .sort(() => Math.random() - 0.5);
+
+        if (currentQuestions.length === 0) {
+            alert('No questions found for this module.');
+            return;
         }
-        return array;
-    }
 
-    function startQuiz(topicKey, title) {
-        currentModuleTitle = title;
-        document.getElementById('dashboard').style.display = 'none';
-        document.getElementById('quiz-area').style.display = 'block';
-        
-        // Filter and Shuffle Questions
-        currentQuestions = allQuestions.filter(q => q.topic === topicKey);
-        currentQuestions = shuffle(currentQuestions);
-        
+        currentModuleTitle = moduleTitle;
         currentIndex = 0;
         score = 0;
         secondsElapsed = 0;
-        document.getElementById('score-display').innerText = `Score: 0`;
-        
+
+        document.getElementById('score-display').innerText = 'Score: 0';
+        document.getElementById('dashboard').style.display = 'none';
+        document.getElementById('quiz-area').style.display = 'block';
+
         startTimer();
         loadQuestion();
     }
 
+    // --- TIMER ---
     function startTimer() {
         clearInterval(timerInterval);
+        document.getElementById('timer-display').innerText = '00:00';
         timerInterval = setInterval(() => {
             secondsElapsed++;
-            const m = String(Math.floor(secondsElapsed / 60)).padStart(2, '0');
-            const s = String(secondsElapsed % 60).padStart(2, '0');
-            document.getElementById('timer-display').innerText = `${m}:${s}`;
+            document.getElementById('timer-display').innerText = formatTime(secondsElapsed);
         }, 1000);
     }
 
-function loadQuestion() {
-        document.getElementById('next-btn').style.display = 'none';
-        document.getElementById('rationale-box').style.display = 'none';
-        
-        const q = currentQuestions[currentIndex];
-        document.getElementById('progress-text').innerText = `${currentModuleTitle} - Question ${currentIndex + 1} of ${currentQuestions.length}`;
-        document.getElementById('question-text').innerText = q.q;
-        
-        // --- NEW IMAGE LOGIC ---
-        const imageElement = document.getElementById('question-image');
-        if (q.image && q.image.trim() !== "") {
-            imageElement.src = q.image; // Make sure your image files are in the same folder as index.html
-            imageElement.style.display = 'block';
+    function formatTime(totalSeconds) {
+        const mins = String(Math.floor(totalSeconds / 60)).padStart(2, '0');
+        const secs = String(totalSeconds % 60).padStart(2, '0');
+        return `${mins}:${secs}`;
+    }
+
+    // --- LOAD QUESTION (HANDLES SINGLE-CHOICE & SATA) ---
+    function loadQuestion() {
+        isAnswered = false;
+        selectedSATA = [];
+
+        const item = currentQuestions[currentIndex];
+        const qText = item.q || item.question;
+        const correctAns = item.correct !== undefined ? item.correct : item.correctAnswer;
+        const isSATA = Array.isArray(correctAns);
+
+        document.getElementById('progress-text').innerText =
+            `Question ${currentIndex + 1} of ${currentQuestions.length}${isSATA ? ' — (Select All That Apply)' : ''}`;
+        document.getElementById('question-text').innerText = qText;
+
+        // Handle optional clinical image
+        const imgEl = document.getElementById('question-image');
+        if (item.image && item.image.trim() !== '') {
+            imgEl.src = item.image;
+            imgEl.style.display = 'block';
         } else {
-            imageElement.style.display = 'none';
-            imageElement.src = "";
+            imgEl.style.display = 'none';
         }
-        // -----------------------
-        
-        const optsContainer = document.getElementById('options-container');
-        optsContainer.innerHTML = '';
-        
-        q.options.forEach((opt, index) => {
+
+        // Reset rationale & buttons
+        document.getElementById('rationale-box').style.display = 'none';
+        const nextBtn = document.getElementById('next-btn');
+        nextBtn.style.display = 'none';
+        nextBtn.innerText = currentIndex === currentQuestions.length - 1 ? 'Finish Module ✓' : 'Next Question →';
+
+        const oldSubmit = document.getElementById('sata-submit-btn');
+        if (oldSubmit) oldSubmit.remove();
+
+        const container = document.getElementById('options-container');
+        container.innerHTML = '';
+
+        item.options.forEach((optText, idx) => {
             const btn = document.createElement('button');
             btn.className = 'option';
-            btn.innerText = opt;
-            btn.onclick = () => selectAnswer(index, btn);
-            optsContainer.appendChild(btn);
+            btn.innerText = isSATA ? `☐ ${optText}` : optText;
+
+            if (isSATA) {
+                btn.onclick = () => toggleSATAOption(idx, btn, optText);
+            } else {
+                btn.onclick = () => checkSingleAnswer(idx, correctAns);
+            }
+
+            container.appendChild(btn);
         });
+
+        // Create Submit Answer button dynamically for SATA questions
+        if (isSATA) {
+            const submitBtn = document.createElement('button');
+            submitBtn.id = 'sata-submit-btn';
+            submitBtn.innerText = 'Submit Answer';
+            submitBtn.disabled = true;
+            submitBtn.style.cssText =
+                'background-color: var(--accent); color: white; border: none; padding: 12px 25px; border-radius: 6px; cursor: pointer; font-size: 1rem; font-weight: bold; margin-top: 15px; opacity: 0.5;';
+            submitBtn.onclick = () => gradeSATAAnswer(correctAns, submitBtn);
+            container.after(submitBtn);
+        }
     }
 
-    function selectAnswer(selectedIndex, btnElement) {
-        const q = currentQuestions[currentIndex];
-        const buttons = document.querySelectorAll('.option');
-        
-        // Disable all buttons
-        buttons.forEach(b => b.disabled = true);
-        
-        // Check correctness
-        if (selectedIndex === q.correct) {
-            btnElement.classList.add('correct');
+    // --- TOGGLE CHECKBOX FOR SATA ---
+    function toggleSATAOption(idx, btn, optText) {
+        if (isAnswered) return;
+
+        if (selectedSATA.includes(idx)) {
+            selectedSATA = selectedSATA.filter(i => i !== idx);
+            btn.innerText = `☐ ${optText}`;
+            btn.style.borderColor = '';
+            btn.style.backgroundColor = '';
+        } else {
+            selectedSATA.push(idx);
+            btn.innerText = `☑ ${optText}`;
+            btn.style.borderColor = 'var(--accent)';
+            btn.style.backgroundColor = 'rgba(2, 132, 199, 0.12)';
+        }
+
+        const submitBtn = document.getElementById('sata-submit-btn');
+        if (submitBtn) {
+            submitBtn.disabled = selectedSATA.length === 0;
+            submitBtn.style.opacity = selectedSATA.length === 0 ? '0.5' : '1';
+        }
+    }
+
+    // --- GRADE SATA QUESTION ---
+    function gradeSATAAnswer(correctAns, submitBtn) {
+        if (isAnswered || selectedSATA.length === 0) return;
+        isAnswered = true;
+        submitBtn.style.display = 'none';
+
+        const isExactMatch =
+            selectedSATA.length === correctAns.length &&
+            correctAns.every(i => selectedSATA.includes(i));
+
+        if (isExactMatch) {
             score++;
             document.getElementById('score-display').innerText = `Score: ${score}`;
-        } else {
-            btnElement.classList.add('incorrect');
-            buttons[q.correct].classList.add('correct'); // Reveal correct
         }
-        
-        // Show rationale
-        document.getElementById('rationale-text').innerText = q.rationale;
-        document.getElementById('rationale-box').style.display = 'block';
-        
-        // Setup next button text
-        const nextBtn = document.getElementById('next-btn');
-        if (currentIndex === currentQuestions.length - 1) {
-            nextBtn.innerText = 'Finish Quiz';
-        } else {
-            nextBtn.innerHTML = 'Next Question &rarr;';
-        }
-        nextBtn.style.display = 'inline-block';
+
+        const buttons = document.querySelectorAll('#options-container .option');
+        buttons.forEach((btn, i) => {
+            btn.disabled = true;
+            btn.style.borderColor = '';
+            btn.style.backgroundColor = '';
+
+            if (correctAns.includes(i)) {
+                btn.classList.add('correct');
+                if (!selectedSATA.includes(i)) {
+                    btn.innerText = btn.innerText.replace('☐', '✔ (Missed)');
+                }
+            } else if (selectedSATA.includes(i)) {
+                btn.classList.add('incorrect');
+            }
+        });
+
+        showRationale();
     }
 
+    // --- GRADE SINGLE-CHOICE QUESTION ---
+    function checkSingleAnswer(selectedIdx, correctAns) {
+        if (isAnswered) return;
+        isAnswered = true;
+
+        if (selectedIdx === correctAns) {
+            score++;
+            document.getElementById('score-display').innerText = `Score: ${score}`;
+        }
+
+        const buttons = document.querySelectorAll('#options-container .option');
+        buttons.forEach((btn, i) => {
+            btn.disabled = true;
+            if (i === correctAns) {
+                btn.classList.add('correct');
+            } else if (i === selectedIdx) {
+                btn.classList.add('incorrect');
+            }
+        });
+
+        showRationale();
+    }
+
+    // --- SHOW CLINICAL RATIONALE ---
+    function showRationale() {
+        const item = currentQuestions[currentIndex];
+        document.getElementById('rationale-text').innerText =
+            item.rationale || 'No rationale provided.';
+        document.getElementById('rationale-box').style.display = 'block';
+        document.getElementById('next-btn').style.display = 'inline-block';
+    }
+
+    // --- NEXT QUESTION ---
     function nextQuestion() {
         currentIndex++;
         if (currentIndex < currentQuestions.length) {
@@ -5882,36 +5978,50 @@ function loadQuestion() {
         }
     }
 
-    function endQuiz(isQuit) {
+    // --- END SESSION & SAVE SCORE ---
+    function endQuiz(isEarlyQuit) {
         clearInterval(timerInterval);
-        const m = String(Math.floor(secondsElapsed / 60)).padStart(2, '0');
-        const s = String(secondsElapsed % 60).padStart(2, '0');
-        const finalTime = `${m}:${s}`;
-        
-        // Only log to history if not manually quit on first question without answering
-        if (!isQuit || currentIndex > 0 || score > 0) {
-            const tbody = document.getElementById('history-body');
-            const row = document.createElement('tr');
-            const dateStr = new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
-            
-            let statusText = isQuit ? `<span style="color: var(--incorrect); font-size: 0.8rem;">(Quit Early)</span>` : '';
-            
-            row.innerHTML = `
-                <td><strong>${currentModuleTitle}</strong> ${statusText}</td>
-                <td>${score} / ${currentQuestions.length}</td>
-                <td>${finalTime}</td>
-                <td>${new Date().toLocaleDateString()} ${dateStr}</td>
-            `;
-            tbody.prepend(row);
+        const attempted = isEarlyQuit ? currentIndex : currentQuestions.length;
+
+        if (attempted > 0) {
+            saveHistory(currentModuleTitle, `${score} / ${attempted}`, formatTime(secondsElapsed));
         }
-        
-        // Return to dashboard
+
+        if (!isEarlyQuit) {
+            alert(`Module Complete!\n${currentModuleTitle}\nScore: ${score} / ${currentQuestions.length}\nTime: ${formatTime(secondsElapsed)}`);
+        }
+
         document.getElementById('quiz-area').style.display = 'none';
         document.getElementById('dashboard').style.display = 'block';
-        
-        // Reset header displays
-        document.getElementById('timer-display').innerText = `00:00`;
-        document.getElementById('score-display').innerText = `Score: 0`;
+        renderHistory();
+    }
+
+    // --- LEADERBOARD / SESSION HISTORY ---
+    function saveHistory(moduleName, scoreText, timeText) {
+        const history = JSON.parse(localStorage.getItem('ccn_quiz_history') || '[]');
+        history.unshift({
+            module: moduleName,
+            score: scoreText,
+            time: timeText,
+            date: new Date().toLocaleDateString()
+        });
+        if (history.length > 10) history.pop();
+        localStorage.setItem('ccn_quiz_history', JSON.stringify(history));
+    }
+
+    function renderHistory() {
+        const tbody = document.getElementById('history-body');
+        if (!tbody) return;
+        const history = JSON.parse(localStorage.getItem('ccn_quiz_history') || '[]');
+
+        if (history.length === 0) {
+            tbody.innerHTML = '<tr><td colspan="4" style="text-align:center; color: var(--text-muted);">No sessions recorded yet.</td></tr>';
+            return;
+        }
+
+        tbody.innerHTML = history
+            .map(row => `<tr><td>${row.module}</td><td>${row.score}</td><td>${row.time}</td><td>${row.date}</td></tr>`)
+            .join('');
     }
 
 </script>
