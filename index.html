@@ -235,6 +235,12 @@
                 <div class="topic-count">100 Questions</div>
                 <div class="topic-desc">Brain Injury, GCS, Seizure, LOC (SvO2)</div>
             </div>
+            <div class="topic-card" onclick="startQuiz('ACLS', 'ACLS')">
+                <div class="topic-icon">🧠</div>
+                <div class="topic-title">Advanced Cardiac Life Support</div>
+                <div class="topic-count">80 Questions</div>
+                <div class="topic-desc">ACLS, CODE BLUE, CABD, 5 H's & 5 T's (SvO2)</div>
+            </div>
         </div>
         
         <h3 style="margin-top: 30px;">Session History / Leaderboard</h3>
@@ -5757,13 +5763,729 @@ topic: 'ecg',
     correct: [0, 1, 2],
     rationale: "Objective, timestamped charting on neurologic flowsheets, immediate SBAR escalation for a 2-point or greater GCS drop or pupillary change, and logging off EHR workstations protect patient safety, record integrity, and confidentiality. Posting patient details online (D) or releasing information without verifying authorized healthcare proxy status/passcodes (E) violates HIPAA and healthcare privacy laws."
   },
+{
+    topic: 'ACLS',
+    q: "A nurse enters a hospital room and finds an adult client slumped over in bed, unresponsive to loud verbal stimuli and sternal rub. Applying the ACLS CABD approach, which action should the nurse perform immediately after calling for help and activating the emergency response system?",
+    options: [
+      "Open the airway using a head-tilt/chin-lift maneuver and deliver two rescue breaths.",
+      "Simultaneously check for normal breathing and palpate the carotid pulse for no more than 10 seconds.",
+      "Attach the automated external defibrillator (AED) pads before checking for circulation.",
+      "Insert an oropharyngeal airway and connect a bag-mask device to 100% oxygen."
+    ],
+    correct: 1,
+    rationale: "Under the CABD (Circulation, Airway, Breathing, Defibrillation) approach, assessing circulation takes precedence over airway and breathing. Healthcare providers simultaneously check for breathing and palpate a central pulse (carotid or femoral) for at least 5 seconds but no more than 10 seconds to avoid delaying chest compressions. Options A and D follow the outdated A-B-C sequence, which delays vital organ perfusion. Option C delays immediate CPR if no defibrillator is already attached."
+  },
+  {
+    topic: '',
+    q: "During a cardiac arrest resuscitation, the Team Leader observes that the chest compression fraction is dropping to 65% and the waveform capnography (ETCO2) reading is 8 mmHg. Which instruction by the Team Leader directly corrects high-quality CPR parameters during the \"C\" phase of CABD?",
+    options: [
+      "\"Pause compressions for 15 seconds to allow the airway nurse to suction the oropharynx.\"",
+      "\"Compress at a rate of 100 to 120 per minute to a depth of at least 2 inches, allowing full chest recoil.\"",
+      "\"Increase compression depth to 3 inches and deliver 20 breaths per minute via the bag-mask.\"",
+      "\"Keep hands resting slightly on the sternum between compressions to maintain proper hand placement.\""
+    ],
+    correct: 1,
+    rationale: "High-quality CPR requires pushing hard (at least 2 inches [5 cm], not exceeding 2.4 inches), pushing fast (100–120 compressions/min), allowing complete chest recoil between compressions, and keeping the chest compression fraction above 80%. Low ETCO2 (<10 mmHg) indicates inadequate cardiac output from poor CPR quality. Pausing for 15 seconds (A) exceeds the 10-second maximum interruption limit, excessive depth/ventilation (C) causes barotrauma and impairs venous return, and leaning on the chest (D) prevents cardiac refilling."
+  },
+  {
+    topic: 'ACLS',
+    q: "While executing the \"C\" (Circulation) step of the CABD assessment for a client in cardiac arrest, the IV/Medication Nurse is unable to secure a peripheral intravenous line after two rapid attempts. Based on current AHA ACLS standards, what is the nurse's best next action for vascular access?",
+    options: [
+      "Prepare Epinephrine 2.5 mg diluted in 10 mL normal saline for endotracheal tube (ETT) instillation.",
+      "Insert a proximal tibial or humeral intraosseous (IO) needle immediately.",
+      "Halt chest compressions so the physician can place a subclavian central venous catheter.",
+      "Administer resuscitation medications subcutaneously until a peripheral vein is found."
+    ],
+    correct: 1,
+    rationale: "While peripheral IV access is preferred first when feasible, intraosseous (IO) cannulation is the primary recommended alternative when IV access cannot be established rapidly, providing reliable access to the non-collapsible marrow venous plexus. Note that current AHA guidelines have removed intra-arrest endotracheal (ETT) drug administration (A) due to erratic absorption and inferior outcomes. Stopping CPR for a central line (C) causes lethal interruptions, and subcutaneous absorption (D) is nonexistent during arrest."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client brought into the emergency department after a motor vehicle collision is unresponsive, apneic, and pulseless. A cervical spine injury is suspected, and no advanced airway is yet in place. How should the Airway Nurse manage the \"A\" and \"B\" steps of CABD?",
+    options: [
+      "Perform a head-tilt/chin-lift maneuver and deliver continuous breaths at 1 breath every 3 seconds.",
+      "Perform a jaw-thrust maneuver and deliver 2 breaths after every 30 chest compressions.",
+      "Insert a nasopharyngeal airway and hyperventilate the client to reverse respiratory acidosis.",
+      "Deliver 1 breath every 6 seconds while the compressor performs uninterrupted chest compressions."
+    ],
+    correct: 1,
+    rationale: "When cervical spine trauma is suspected, the airway must be opened using a jaw-thrust maneuver rather than a head-tilt/chin-lift to prevent spinal cord injury. Before an advanced airway (endotracheal tube or supraglottic airway) is placed, resuscitation follows a 30:2 compression-to-ventilation ratio, pausing briefly for 2 ventilations (each delivered over 1 second just until visible chest rise). Option C is contraindicated in head/facial trauma and causes hyperventilation, while Option D applies only after an advanced airway is secured."
+  },
+  {
+    topic: 'ACLS',
+    q: "An anesthesiologist successfully places an endotracheal tube during a Code Blue resuscitation. How must the team modify the \"B\" (Breathing) and \"C\" (Circulation) coordination immediately after tube placement is confirmed?",
+    options: [
+      "Continue the 30:2 ratio, pausing compressions for 2 seconds every 30 compressions to deliver breaths.",
+      "Deliver continuous chest compressions without pauses, providing 1 asynchronous breath every 6 seconds.",
+      "Deliver 1 breath every 3 seconds (20 breaths/min) with continuous chest compressions to maximize oxygenation.",
+      "Pause compressions every 60 seconds to auscultate bilateral breath sounds and verify cuff pressure."
+    ],
+    correct: 1,
+    rationale: "Once an advanced airway (endotracheal tube or supraglottic device) is in place, the compressor delivers continuous chest compressions without pauses, and the airway provider delivers 1 breath every 6 seconds (10 breaths/min). Delivering 20 breaths/min (C) causes excessive intrathoracic pressure, which decreases venous return to the heart and lowers coronary perfusion pressure. Continuous waveform capnography monitors tube placement without needing to pause compressions (D)."
+  },
+  {
+    topic: 'ACLS',
+    q: "During the \"D\" (Defibrillation) phase of the initial CABD assessment, a defibrillator arrives at the bedside while high-quality CPR is underway. Which sequence best preserves chest compression fraction while preparing to analyze the rhythm?",
+    options: [
+      "Stop chest compressions immediately, apply the adhesive pads, and wait 20 seconds for the monitor to calibrate.",
+      "Apply the adhesive pads to the bare chest while compressions continue, pausing CPR for <10 seconds only to analyze the rhythm.",
+      "Shave the entire chest and bathe the skin with alcohol before applying pads, pausing CPR until the skin dries.",
+      "Place one pad over the sternum and the second pad directly over the implantable pacemaker generator."
+    ],
+    correct: 1,
+    rationale: "Adhesive defibrillator pads should be applied without interrupting chest compressions. Rhythm analysis and pulse checks must be kept under 10 seconds to maximize survival. Using alcohol (C) creates a fire hazard during defibrillation, and pads must be placed at least 1 inch (2.5 cm) away from an implantable pacemaker/ICD generator (D) to avoid device damage and blocked current delivery."
+  },
+  {
+    topic: 'ACLS',
+    q: "A telemetry nurse notices the cardiac monitor suddenly alarms and displays a regular, wide-complex tachycardia at a rate of 180 bpm with uniform QRS morphology and no visible P waves. What is the nurse's absolute first priority action?",
+    options: [
+      "Deliver an immediate unsynchronized defibrillation shock at 200 Joules.",
+      "Assess the client's responsiveness and palpate for a central pulse.",
+      "Administer Amiodarone 300 mg rapid IV push.",
+      "Prepare for immediate synchronized cardioversion at 100 Joules."
+    ],
+    correct: 1,
+    rationale: "Always treat the client, not just the monitor. Monomorphic Ventricular Tachycardia (VT) can occur either with a pulse (perfusing) or without a pulse (cardiac arrest). Checking for responsiveness and a central pulse within 10 seconds determines the entire treatment pathway: pulseless VT requires immediate CPR and unsynchronized defibrillation (A), whereas VT with a pulse is treated with synchronized cardioversion if unstable (D) or antiarrhythmic infusions if stable."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client collapses in the hallway, and the cardiac monitor reveals chaotic, irregular, rapid undulations with no discernible P waves, QRS complexes, or T waves. Why is unsynchronized defibrillation indicated rather than synchronized cardioversion for this rhythm?",
+    options: [
+      "The heart rate is below 100 bpm, which prevents the defibrillator's sync mode from engaging.",
+      "There are no formed QRS complexes (R waves) for the defibrillator to sense and synchronize the shock.",
+      "Synchronized cardioversion delivers too much electrical energy and would cause myocardial necrosis.",
+      "Unsynchronized defibrillation selectively stimulates the AV node without depolarizing the ventricles."
+    ],
+    correct: 1,
+    rationale: "This rhythm is Ventricular Fibrillation (VF), in which multiple ventricular ectopic foci fire chaotically, causing the ventricles to quiver with zero cardiac output. Synchronized cardioversion requires the machine to detect a distinct R wave to time its shock away from the vulnerable T wave. Because VF lacks any formed QRS complexes, turning on \"Sync\" mode will prevent the machine from discharging; therefore, unsynchronized defibrillation is required to depolarize the entire myocardium simultaneously."
+  },
+  {
+    topic: 'ACLS',
+    q: "During a Code Blue, a client's cardiac rhythm suddenly transitions from coarse Ventricular Fibrillation to an apparently flat isoelectric line on Lead II. Before concluding the client is in asystole, which action must the Monitor/Defibrillator Operator take?",
+    options: [
+      "Immediately deliver a 360-Joule shock in case the rhythm is actually fine Ventricular Fibrillation.",
+      "Check lead/pad connections, increase the ECG gain (size), and verify the rhythm in a second lead.",
+      "Administer Atropine 1 mg IV push to stimulate sinoatrial node automaticity.",
+      "Pause chest compressions for 30 seconds to eliminate mechanical artifact on the tracing."
+    ],
+    correct: 1,
+    rationale: "A flat line on a single lead can be caused by a loose lead/disconnected cable, low ECG amplitude (gain), or fine Ventricular Fibrillation perpendicular to the monitored lead. Because fine VF is shockable while true asystole is non-shockable, the operator must quickly check connections, turn up the gain, and confirm the rhythm in a second lead. Blindly shocking asystole (A) wastes critical perfusion time, and Atropine (C) is not recommended for asystole."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client admitted with massive gastrointestinal bleeding becomes unresponsive. The cardiac monitor shows an organized sinus rhythm at a rate of 84 bpm with narrow QRS complexes, but the nurse cannot palpate a carotid or femoral pulse. How should the nurse classify and manage this rhythm?",
+    options: [
+      "Normal Sinus Rhythm; obtain a 12-lead ECG and check a manual cuff blood pressure.",
+      "Pulseless Electrical Activity (PEA); initiate immediate high-quality CPR and administer Epinephrine 1 mg IV/IO.",
+      "Sinus Tachycardia; administer an IV beta-blocker to improve ventricular filling time.",
+      "Ventricular Standstill; prepare immediately for unsynchronized defibrillation at 200 Joules."
+    ],
+    correct: 1,
+    rationale: "Pulseless Electrical Activity (PEA) is defined as any organized or semi-organized electrical rhythm on the ECG (other than VF/pVT) that fails to generate mechanical ventricular contraction or a palpable pulse. Because electrical activity is already present, defibrillation is not indicated; management relies on immediate CPR, Epinephrine 1 mg IV/IO every 3–5 minutes, and aggressive treatment of reversible causes—in this case, hypovolemia from GI bleeding."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client with end-stage cardiomyopathy experiences cardiac arrest. The ECG tracing shows regular P waves occurring at 70 bpm with a completely flat baseline between them and zero QRS complexes. Which intervention is contraindicated for this client?",
+    options: [
+      "Initiating high-quality chest compressions at 100–120/min.",
+      "Administering Epinephrine 1 mg IV every 3 to 5 minutes.",
+      "Delivering an unsynchronized shock at 200 Joules.",
+      "Evaluating the client for reversible causes such as hypoxia or acidosis."
+    ],
+    correct: 2,
+    rationale: "The presence of P waves without any ventricular complexes (QRS) is ventricular standstill (a form of asystole where atrial activity briefly persists without ventricular depolarization). Like complete asystole, it is a non-shockable rhythm because there is no disorganized ventricular electrical activity to reset. Delivering a shock interrupts chest compressions and worsens myocardial injury without restoring a rhythm."
+  },
+  {
+    topic: 'ACLS',
+    q: "A nurse responds to a telemetry alarm indicating Ventricular Fibrillation in a client's room. Upon entering, the nurse finds the client sitting upright in bed vigorously brushing their teeth and talking normally. What is the nurse's best action?",
+    options: [
+      "Activate the Code Blue team and bring the crash cart to the bedside.",
+      "Reassure the client, inspect the ECG electrodes/leads, and document false alarm artifact.",
+      "Administer Amiodarone 150 mg IV over 10 minutes to prevent sustained arrhythmia.",
+      "Place the client supine and prepare for synchronized cardioversion."
+    ],
+    correct: 1,
+    rationale: "Rapid rhythmic somatic movement (such as brushing teeth, shivering, or chest percussion) or a loose electrode creates mechanical artifact on telemetry that closely mimics Ventricular Fibrillation. Always assess the patient first: a client who is awake, talking, and perfusing cannot be in VF."
+  },
+  {
+    topic: 'ACLS',
+    q: "A nursing student asks why Ventricular Fibrillation has a significantly higher survival rate than Asystole when treated promptly. Which explanation by the critical care nurse is most accurate?",
+    options: [
+      "\"VF indicates the myocardium still has high-energy stores and electrical activity that can be reset by a shock, whereas asystole usually represents a depleted, dying myocardium.\"",
+      "\"Asystole is caused by excessive vagal tone that requires high-dose Atropine before CPR can become effective.\"",
+      "\"VF still produces about 40% of normal cardiac output, whereas asystole produces zero cardiac output.\"",
+      "\"Clients in VF do not require chest compressions as long as defibrillation is delivered within 5 minutes.\""
+    ],
+    correct: 0,
+    rationale: "VF represents disorganized electrical depolarization in a myocardium that still possesses metabolic energy reserves capable of responding to early defibrillation. Conversely, asystole typically represents a terminal, energy-depleted myocardium following prolonged hypoxia or untreated VF/PEA, carrying a much poorer prognosis. Both rhythms produce zero cardiac output and require immediate CPR."
+  },
+  {
+    topic: 'ACLS',
+    q: "During a complex Code Blue in the intensive care unit, the client's endotracheal tube becomes dislodged, and the Team Leader is the only provider credentialed to perform difficult airway intubation. How should the Team Leader handle this situation?",
+    options: [
+      "Leave the code unmanaged while intubating, instructing team members to continue whatever they were doing.",
+      "Temporarily delegate the Team Leader role to another qualified clinician while performing the intubation, then resume leadership afterward.",
+      "Instruct the Compressor to pause chest compressions for 45 seconds so the Team Leader can intubate smoothly.",
+      "Delay intubation for 10 minutes until an outside anesthesiologist arrives so the Team Leader never touches the patient."
+    ],
+    correct: 1,
+    rationale: "To maintain situational awareness and coordinate the overall resuscitation, the Team Leader should avoid hands-on tasks. However, if an advanced procedure requires the Team Leader's specialized skill, the leader should temporarily delegate leadership responsibilities to another qualified team member and resume the Team Leader role once the procedure is complete."
+  },
+  {
+    topic: 'ACLS',
+    q: "Which interaction between the Team Leader and the IV/Medication Nurse best demonstrates closed-loop communication during a resuscitation?",
+    options: [
+      "Team Leader: \"Someone give epi now.\" Medication Nurse: Administers Epinephrine 1 mg IV and places the empty syringe on the cart.",
+      "Team Leader: \"Sarah, please administer Epinephrine 1 mg IV push now.\" Medication Nurse: \"Giving Epinephrine 1 mg IV push now... Epinephrine 1 mg IV is in.\"",
+      "Team Leader: \"Give another round of meds.\" Medication Nurse: \"Okay, I'll check the time and give what's next on the algorithm.\"",
+      "Team Leader: \"Sarah, give Amiodarone 300 mg.\" Medication Nurse: Administers the drug silently and nods to the Recorder."
+    ],
+    correct: 1,
+    rationale: "Closed-loop communication prevents medication errors and duplicated doses in high-stress emergencies. It requires the Team Leader to address a specific individual by name with a clear order, the receiver to make eye contact and verbally repeat back the order, and the receiver to verbally confirm once the task is completed."
+  },
+  {
+    topic: 'ACLS',
+    q: "During a prolonged cardiac arrest, the Monitor/Defibrillator Operator announces that the 2-minute CPR cycle is ending. Which action by the Compressor and Defibrillator Operator exemplifies high-performance team coordination?",
+    options: [
+      "The Compressor stops compressions 15 seconds early to rest while the defibrillator charges.",
+      "The Defibrillator Operator pre-charges the device at 1 minute 45 seconds, and the Compressor swaps roles with the alternating team member during the <10-second rhythm check.",
+      "The same Compressor continues for 6 consecutive minutes to maintain consistent compression rhythm and depth.",
+      "The Compressor slows down to 80 compressions/min during the second cycle to conserve physical energy."
+    ],
+    correct: 1,
+    rationale: "Compressor fatigue rapidly degrades compression depth and recoil even before the provider feels tired. High-performance teams rotate compressors every 2 minutes (often alternating with the Monitor/Defibrillator Operator) during the brief (<10-second) rhythm check, and pre-charging the defibrillator just before the 2-minute mark minimizes pre-shock pauses."
+  },
+  {
+    topic: 'ACLS',
+    q: "A respiratory therapist and an Airway Nurse are managing ventilation during a Code Blue. After endotracheal intubation, the waveform capnography screen displays a persistent flat line (ETCO2 = 0 mmHg) despite ongoing chest compressions. What is the Airway Nurse's immediate priority?",
+    options: [
+      "Increase the oxygen flow rate from 15 L/min to 25 L/min on the bag-mask.",
+      "Alert the Team Leader immediately to suspect esophageal intubation and prepare for tube removal/reintubation.",
+      "Administer Sodium Bicarbonate 50 mEq IV to increase circulating carbon dioxide levels.",
+      "Document that the endotracheal tube is properly positioned in the right mainstem bronchus."
+    ],
+    correct: 1,
+    rationale: "Continuous waveform capnography is the gold standard for confirming and monitoring endotracheal tube placement. An abrupt loss of waveform or persistent zero ETCO2 reading despite chest compressions strongly indicates esophageal intubation or tube dislodgement, requiring immediate reassessment and reintubation."
+  },
+  {
+    topic: 'ACLS',
+    q: "The cardiac monitor shows refractory Ventricular Fibrillation after 2 minutes of CPR. As the Monitor/Defibrillator Operator prepares to deliver a 200-Joule shock, which safety check is mandatory immediately before pressing the \"Shock\" button?",
+    options: [
+      "Verify that the \"Sync\" button is illuminated on the defibrillator screen.",
+      "Ensure the bag-mask oxygen tubing is disconnected/moved away from the chest and visually confirm all personnel are clear of the bed and patient.",
+      "Instruct the IV/Medication Nurse to hold the client's wrist to feel for an immediate pulse during discharge.",
+      "Turn off the cardiac monitor briefly to prevent electrical surge damage to the ECG cables."
+    ],
+    correct: 1,
+    rationale: "High-flow oxygen pooled near the chest creates a severe fire/arcing hazard during defibrillation, and any contact with the patient, bed, or conductive fluids can electrocute team members. The operator must visually sweep from head to toe, ensure oxygen delivery devices are clear of the chest, and announce \"All clear\" before discharging."
+  },
+  {
+    topic: 'ACLS',
+    q: "The Team Leader orders Amiodarone 300 mg IV push for a client in pulseless Ventricular Tachycardia. The IV/Medication Nurse administers the medication through a peripheral IV line in the right forearm. Which follow-up action optimizes drug delivery to the central circulation?",
+    options: [
+      "Clamp the IV tubing for 30 seconds to prevent retrograde flow into the IV bag.",
+      "Follow the bolus immediately with a 20 mL normal saline flush and elevate the right arm for 10–20 seconds.",
+      "Decrease the chest compression rate briefly so the medication pools in the right atrium.",
+      "Administer the next dose of Epinephrine simultaneously through the same single-lumen port without flushing."
+    ],
+    correct: 1,
+    rationale: "During cardiac arrest, peripheral blood flow is sluggish even with high-quality CPR. Every IV push medication administered via a peripheral vein must be followed immediately by a 20 mL normal saline flush and elevation of the extremity to propel the drug into the central circulation."
+  },
+  {
+    topic: 'ACLS',
+    q: "During an inpatient Code Blue, 14 staff members crowd into a small semi-private room, creating noise and confusion around the crash cart. Which team members are best positioned to maintain time accuracy and control the room environment?",
+    options: [
+      "The Compressor manages the stopwatch while the Airway Nurse escorts extra staff out of the room.",
+      "The Recorder/Timekeeper tracks intervention intervals and documents the code sheet, while the Nursing Supervisor/Team Leader dismisses non-essential personnel.",
+      "The IV/Medication Nurse documents all times between drug pushes while the Defibrillator Operator manages family visitation.",
+      "The Team Leader leaves the bedside to guard the door while the Recorder calls out shock orders."
+    ],
+    correct: 1,
+    rationale: "A dedicated Recorder/Timekeeper tracks exact timestamps, alerts the Team Leader when 2-minute CPR cycles and 3–5 minute Epinephrine intervals are due, and documents all rhythms, shocks, and drugs. Meanwhile, the Nursing Supervisor (or Team Leader) controls crowd congestion by dismissing unnecessary personnel so essential team members have unobstructed access to the patient and crash cart."
+  },
+        {
+    topic: 'ACLS',
+    q: "A client in the telemetry unit goes into Ventricular Fibrillation. High-quality CPR is initiated, pads are applied, and the Monitor/Defibrillator Operator delivers the first unsynchronized shock at 200 Joules. What is the team's immediate next action?",
+    options: [
+      "Palpate the carotid pulse for 10 seconds to determine if the shock restored perfusion.",
+      "Immediately resume chest compressions for 2 minutes before rechecking the rhythm or pulse.",
+      "Administer Amiodarone 300 mg IV push before restarting chest compressions.",
+      "Deliver two additional stacked shocks rapidly to ensure complete myocardial depolarization."
+    ],
+    correct: 1,
+    rationale: "Immediately after delivering a defibrillation shock, the team must resume CPR starting with chest compressions for 2 minutes without pausing for a rhythm or pulse check. Even when a shock successfully terminates VF, the stunned myocardium rarely generates an immediate perfusing pulse, and chest compressions are essential to restore coronary perfusion pressure. Stacked shocks (D) are no longer recommended, and antiarrhythmics (C) are introduced later in the algorithm."
+  },
+  {
+    topic: 'ACLS',
+    q: "During a resuscitation for refractory Ventricular Fibrillation, the client receives Shock #1, 2 minutes of CPR (during which IO access is obtained), and Shock #2. Immediately after Shock #2 is delivered and CPR resumes, which medication is indicated first in the shockable pathway?",
+    options: [
+      "Amiodarone 300 mg IO push",
+      "Epinephrine 1 mg IO push",
+      "Lidocaine 1.5 mg/kg IO push",
+      "Atropine 1 mg IO push"
+    ],
+    correct: 1,
+    rationale: "In the Adult Cardiac Arrest Shockable Pathway, Epinephrine 1 mg IV/IO (repeated every 3–5 minutes) is administered after the second shock during the subsequent 2-minute CPR cycle. Epinephrine's alpha-adrenergic vasoconstriction increases aortic diastolic pressure, improving coronary and cerebral blood flow and priming the heart for subsequent defibrillation. Antiarrhythmics (Amiodarone or Lidocaine) are given after the third shock."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client remains in pulseless Ventricular Tachycardia despite two shocks, high-quality CPR, and an initial dose of Epinephrine 1 mg IV. At the next 2-minute rhythm check, the rhythm is still pulseless VT, so Shock #3 is delivered. Which antiarrhythmic order should the IV/Medication Nurse anticipate immediately after resuming CPR?",
+    options: [
+      "Amiodarone 150 mg IV infusion over 10 minutes",
+      "Amiodarone 300 mg IV push",
+      "Adenosine 6 mg rapid IV push",
+      "Lidocaine 3 mg/kg single IV bolus"
+    ],
+    correct: 1,
+    rationale: "For VF/pVT refractory to 3 shocks and Epinephrine, Amiodarone 300 mg IV/IO bolus is administered during the 2-minute CPR cycle following the third shock (with a second dose of 150 mg if needed). Option A (150 mg over 10 minutes) is the dosing protocol for stable VT with a pulse. Adenosine (C) is for narrow-complex SVT, and 3 mg/kg (D) is the maximum cumulative dose for Lidocaine, not the initial bolus (1–1.5 mg/kg)."
+  },
+  {
+    topic: 'ACLS',
+    q: "A nurse responds to a cardiac arrest on an outpatient unit equipped with an unfamiliar biphasic manual defibrillator whose manufacturer-recommended energy dose is not labeled on the device. What energy setting should the nurse select for the initial shock in Ventricular Fibrillation?",
+    options: [
+      "50 Joules",
+      "100 Joules",
+      "The maximum energy dose available on the defibrillator",
+      "360 Joules on a monophasic waveform conversion"
+    ],
+    correct: 2,
+    rationale: "For biphasic defibrillators, providers should use the manufacturer's recommended initial energy (typically 120–200 J); however, if the manufacturer's recommendation is unknown, the maximum available energy dose should be used. Subsequent shocks should be at an equivalent or higher energy setting. (360 J is the standard setting for monophasic defibrillators)."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client in cardiac arrest receives 200 J for Ventricular Fibrillation, followed by 2 minutes of CPR. At the rhythm check, the monitor displays an organized sinus-appearing complex at 76 bpm, so the team checks for a carotid pulse for 8 seconds and finds none. What is the correct next step in the algorithm?",
+    options: [
+      "Deliver a second 200-Joule shock because the client still lacks a pulse.",
+      "Transition to the Non-Shockable Pathway (PEA), resume CPR immediately, and administer Epinephrine 1 mg IV.",
+      "Administer Amiodarone 300 mg IV push to convert the organized rhythm into a perfusing beat.",
+      "Prepare for immediate synchronized cardioversion at 100 Joules."
+    ],
+    correct: 1,
+    rationale: "When a shockable rhythm converts into an organized electrical rhythm without a pulse, the client has transitioned into Pulseless Electrical Activity (PEA). Because the rhythm is no longer VF or pVT, further shocks are contraindicated. The team must immediately switch to the Non-Shockable Pathway, resume high-quality CPR, administer Epinephrine 1 mg IV/IO, and search for reversible causes."
+  },
+  {
+    topic: 'ACLS',
+    q: "During a prolonged VF arrest, a client has received 3 shocks, Epinephrine 1 mg IV twice, and Amiodarone 300 mg IV followed by 150 mg IV. If the client remains in refractory VF after the fourth shock, which pharmacological action is appropriate?",
+    options: [
+      "Administer a third dose of Amiodarone 150 mg IV push.",
+      "Continue Epinephrine 1 mg IV every 3–5 minutes and aggressively treat reversible causes (5 H's and 5 T's).",
+      "Administer Lidocaine 1.5 mg/kg IV push on top of the full Amiodarone loading doses.",
+      "Administer Atropine 1 mg IV every 3 minutes to increase myocardial automaticity."
+    ],
+    correct: 1,
+    rationale: "Amiodarone is limited to two arrest doses (300 mg initial bolus, followed by one 150 mg repeat dose), and stacking multiple antiarrhythmics (C) increases proarrhythmic toxicity. Ongoing management relies on uninterrupted high-quality CPR, Epinephrine 1 mg every 3–5 minutes, defibrillation, and identifying/correcting underlying reversible causes (such as acute coronary thrombosis or electrolyte imbalances)."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client admitted with severe sepsis becomes unresponsive and pulseless, and the cardiac monitor shows a slow, wide-complex idioventricular rhythm at 32 bpm (PEA). How does the timing of Epinephrine administration in this pathway differ from the Shockable Pathway?",
+    options: [
+      "Epinephrine is withheld until three 2-minute cycles of CPR have failed to restore a pulse.",
+      "Epinephrine 1 mg IV/IO is administered as soon as feasible after vascular access is obtained.",
+      "Epinephrine is given at a higher initial dose of 3 mg IV push to overcome severe vasoplegia.",
+      "Epinephrine is contraindicated in bradycardic PEA until Atropine 3 mg has been given."
+    ],
+    correct: 1,
+    rationale: "In the Non-Shockable Pathway (Asystole/PEA), defibrillation cannot be used, so Epinephrine 1 mg IV/IO is administered as soon as feasible (ASAP) once IV/IO access is established, and repeated every 3–5 minutes. Early Epinephrine administration in non-shockable rhythms is directly associated with higher rates of ROSC."
+  },
+  {
+    topic: 'ACLS',
+    q: "A newly licensed nurse asks why the Team Leader did not order a shock for a client in Pulseless Electrical Activity (PEA) whose monitor showed narrow QRS complexes at 90 bpm. Which physiological explanation is most accurate?",
+    options: [
+      "\"Defibrillation is designed to halt chaotic electrical activity; in PEA, organized electrical conduction already exists, so a shock cannot fix the mechanical failure.\"",
+      "\"Delivering a shock to a heart with narrow QRS complexes permanently destroys the Bundle of His.\"",
+      "\"PEA has a higher survival rate with medications alone than with electrical therapy.\"",
+      "\"The defibrillator will not discharge unless the heart rate exceeds 150 beats per minute.\""
+    ],
+    correct: 0,
+    rationale: "In PEA, the cardiac conduction system is already generating organized electrical impulses, but the myocardium cannot contract effectively due to a severe physiological insult (e.g., hypovolemia, hypoxia, tamponade, massive PE). Defibrillation only resets abnormal electrical depolarization; shocking PEA is useless and causes harmful interruptions in chest compressions."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client is being resuscitated for confirmed Asystole. After 2 minutes of CPR and an initial dose of Epinephrine 1 mg IV, the team pauses for a 6-second rhythm check and observes coarse Ventricular Fibrillation on the monitor. What is the immediate priority action?",
+    options: [
+      "Continue CPR for another 2 minutes and administer a second dose of Epinephrine before shocking.",
+      "Immediately transition to the Shockable Pathway and deliver one unsynchronized shock.",
+      "Administer Amiodarone 300 mg IV push first to stabilize the coarse VF wave.",
+      "Check a second ECG lead to confirm the coarse VF is not a loose electrode."
+    ],
+    correct: 1,
+    rationale: "If a non-shockable rhythm (Asystole or PEA) converts to VF or pulseless VT at any rhythm check, the team must immediately switch to the Shockable Pathway and deliver one unsynchronized shock, followed immediately by 2 minutes of CPR. Delaying defibrillation to give drugs first reduces the chance of successful conversion."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client with diabetic ketoacidosis and severe dehydration arrests in PEA. Despite 6 minutes of high-quality CPR, an advanced airway, and two doses of Epinephrine 1 mg IV, the client remains pulseless with a narrow-complex rhythm at 118 bpm. Which intervention addresses the most critical determinant of survival in PEA?",
+    options: [
+      "Increasing Epinephrine to 1 mg every 1 minute.",
+      "Infusing a rapid isotonic crystalloid bolus while evaluating for severe acidosis and hyperkalemia.",
+      "Initiating transcutaneous pacing at a rate of 80 bpm and output of 100 mA.",
+      "Administering Atropine 1 mg IV push to improve ventricular contractility."
+    ],
+    correct: 1,
+    rationale: "Survival from PEA depends almost entirely on identifying and reversing the underlying cause (5 H's and 5 T's). Tachycardic PEA in a DKA patient strongly points to severe hypovolemia, hydrogen ion (acidosis), and hyperkalemia. Neither Atropine nor transcutaneous pacing (C, D) is recommended in the cardiac arrest algorithm for PEA/asystole."
+  },
+  {
+    topic: 'ACLS',
+    q: "During a Code Blue for Asystole, a provider suggests initiating external transcutaneous pacing (TCP) to stimulate ventricular contractions. Why should the Team Leader decline this intervention?",
+    options: [
+      "TCP requires synchronized R-wave detection, which is absent in asystole.",
+      "Clinical trials demonstrate that TCP is ineffective in asystole and delays/interrupts high-quality chest compressions.",
+      "TCP can only be used in clients who have an implanted permanent pacemaker.",
+      "TCP causes severe hyperkalemia when used during non-shockable cardiac arrest."
+    ],
+    correct: 1,
+    rationale: "AHA ACLS guidelines explicitly state that transcutaneous pacing is NOT recommended for asystole. In asystole, the myocardium is typically severely ischemic and acidotic, rendering it unresponsive to external pacing stimuli while causing detrimental pauses in chest compressions."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client with congenital Long QT Syndrome develops a rapid, wide-complex tachycardia where the QRS complexes vary continuously in amplitude and twist around the baseline. The client is lethargic, diaphoretic, and has a blood pressure of 68/40 mmHg with a faint carotid pulse. Which electrical therapy is indicated?",
+    options: [
+      "Synchronized cardioversion at 100 Joules",
+      "Unsynchronized defibrillation at 200 Joules (biphasic)",
+      "Transcutaneous pacing at 70 bpm",
+      "Synchronized cardioversion at 50 Joules"
+    ],
+    correct: 1,
+    rationale: "Unstable polymorphic Ventricular Tachycardia (such as Torsades de Pointes) is a critical ACLS exception: even if a faint pulse is present, it must be treated with unsynchronized defibrillation rather than synchronized cardioversion. Because the QRS complexes constantly change shape and height, the defibrillator cannot reliably detect an R wave in Sync mode and will fail to discharge."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client presents to the emergency department with Atrial Fibrillation with Rapid Ventricular Response at a heart rate of 168 bpm. Which assessment finding mandates immediate Synchronized Cardioversion rather than IV rate-control medications?",
+    options: [
+      "Mild anxiety and palpitations with a blood pressure of 128/80 mmHg",
+      "Acute confusion, cool clammy skin, and a blood pressure of 76/44 mmHg",
+      "A history of hypertension and a serum potassium of 4.1 mEq/L",
+      "Occasional premature ventricular contractions on the telemetry monitor"
+    ],
+    correct: 1,
+    rationale: "Hemodynamic instability—defined by hypotension, acutely altered mental status, signs of shock, ischemic chest discomfort, or acute heart failure—is the absolute indication for immediate synchronized cardioversion in any tachyarrhythmia with a pulse. Stable patients (A) are managed conservatively with vagal maneuvers or rate/rhythm-control medications."
+  },
+  {
+    topic: 'ACLS',
+    q: "The nurse is preparing to perform Synchronized Cardioversion on an unstable client with monomorphic Ventricular Tachycardia with a pulse. After activating the \"Sync\" button on the defibrillator, which visual verification and discharge technique are mandatory?",
+    options: [
+      "Confirm that sync markers appear on the peak of each R wave (not the T wave), and press and hold the shock button until the device discharges.",
+      "Confirm that sync markers appear on the T wave, and tap the shock button briefly for instantaneous release.",
+      "Turn off the ECG leads so the machine senses solely through the chest paddles.",
+      "Ensure no sync markers appear on the screen so the shock fires during ventricular repolarization."
+    ],
+    correct: 0,
+    rationale: "In Sync mode, the operator must visually confirm that the monitor places a sensing marker on every R wave and NOT on tall T waves, because firing during the vulnerable T wave (repolarization) can precipitate Ventricular Fibrillation. Additionally, the operator must press and hold the discharge button until the shock is delivered, as the machine delays discharge until it detects the next R wave."
+  },
+  {
+    topic: 'ACLS',
+    q: "An unstable client with Supraventricular Tachycardia (SVT) receives an initial synchronized cardioversion shock at 100 Joules, but the rhythm fails to convert. Before delivering a second synchronized shock at a higher energy level, what critical step must the operator perform on the defibrillator?",
+    options: [
+      "Switch the adhesive pads from anterior-posterior to sternal-apex placement.",
+      "Re-engage the \"Sync\" mode button because most defibrillators automatically default back to asynchronous mode after delivering a shock.",
+      "Decrease the energy setting to 50 Joules to prevent myocardial stunning.",
+      "Administer Epinephrine 1 mg IV push prior to the second shock."
+    ],
+    correct: 1,
+    rationale: "After discharging a synchronized shock, most monitor/defibrillators automatically revert to asynchronous (defibrillation) mode so the device is ready if the patient deteriorates into VF. If a repeat synchronized cardioversion is required, the operator must re-activate \"Sync\" mode and confirm R-wave markers before delivering the next shock, otherwise an unsynchronized shock could land on a T wave and induce VF."
+  },
+  {
+    topic: 'ACLS',
+    q: "According to current AHA energy guidance for Synchronized Cardioversion, which initial biphasic energy selection is correctly matched to its unstable rhythm?",
+    options: [
+      "Unstable Atrial Fibrillation: 50 Joules",
+      "Unstable Narrow-Complex Regular Tachycardia (SVT): 100 Joules",
+      "Unstable Monomorphic Ventricular Tachycardia with a pulse: 360 Joules",
+      "Unstable Atrial Flutter: 50 Joules"
+    ],
+    correct: 1,
+    rationale: "Current AHA guidance for synchronized cardioversion recommends an initial energy of 100 J for narrow-complex tachycardia (SVT) and monomorphic VT with a pulse, and 200 J for atrial fibrillation and atrial flutter. (360 J is an unsynchronized monophasic defibrillation dose, not a synchronized cardioversion dose)."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client with an acute inferior myocardial infarction develops Third-Degree (Complete) Heart Block with a ventricular rate of 30 bpm, BP of 72/40 mmHg, and dizziness. Atropine is ineffective, so the nurse initiates Transcutaneous Pacing (TCP). Which finding confirms successful mechanical capture?",
+    options: [
+      "Tall pacer spikes appear on the monitor at a rate of 70/min without any following QRS complexes.",
+      "A wide QRS complex follows every pacer spike, and a corresponding femoral pulse is palpated at 70 bpm with rising blood pressure.",
+      "The client's pectoral muscles twitch rhythmically with every pacer impulse.",
+      "The intrinsic P-wave rate increases from 60 bpm to 90 bpm on the cardiac monitor."
+    ],
+    correct: 1,
+    rationale: "Effective transcutaneous pacing requires both electrical capture (a pacer spike followed immediately by a broad QRS complex and T wave) and mechanical capture (a palpable central pulse—carotid or femoral—matching the paced rate, accompanied by improved blood pressure and perfusion). Skeletal muscle twitching (C) only indicates current passing through the chest wall, not myocardial contraction."
+  },
+  {
+    topic: 'ACLS',
+    q: "During Transcutaneous Pacing for symptomatic bradycardia, the nurse sets the demand rate at 70 bpm and slowly increases the current output (mA) until consistent electrical and mechanical capture is achieved at 62 mA. Where should the nurse set the final output milliamperes?",
+    options: [
+      "Decrease the output to 50 mA to conserve battery life and reduce skin burns.",
+      "Set the output at 64 mA (2 mA above the capture threshold).",
+      "Increase the output to the maximum 200 mA to guarantee capture never fails.",
+      "Turn the demand mode off and switch to asynchronous fixed-rate pacing."
+    ],
+    correct: 1,
+    rationale: "Once the minimum pacing threshold (consistent electrical and mechanical capture) is identified, the current output should be set 2 mA (or approximately 10%) above the capture threshold to provide a safety margin against loss of capture without causing unnecessary pain or tissue trauma."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client undergoing Transcutaneous Pacing suddenly loses electrical capture (pacer spikes appear on the ECG without subsequent QRS complexes) and becomes hypotensive. Alongside increasing the mA output and checking pad adhesion, which underlying physiological abnormalities must the nurse immediately evaluate and correct?",
+    options: [
+      "Hypoxia and severe acidosis",
+      "Hypernatremia and metabolic alkalosis",
+      "Mild hypothermia and hyperglycemia",
+      "Hypocalcemia and respiratory alkalosis"
+    ],
+    correct: 0,
+    rationale: "When a myocardium fails to respond to adequate pacing stimuli (loss of capture), the two primary physiological culprits that raise the myocardial depolarization threshold are hypoxia and acidosis. Checking electrode adhesion/connections, increasing mA output, and optimizing oxygenation/ventilation are top priorities."
+  },
+  {
+    topic: 'ACLS',
+    q: "An alert client with symptomatic Mobitz Type II second-degree AV block is stabilized with Transcutaneous Pacing (TCP) at 70 bpm and 65 mA, with a BP of 108/66 mmHg. The client grimaces and reports painful chest thumping with every paced beat. What are the nurse's priority interventions?",
+    options: [
+      "Turn down the mA output until the chest wall muscle twitching stops completely.",
+      "Administer prescribed IV analgesia and/or sedation, and prepare the client for temporary transvenous pacemaker insertion.",
+      "Remove the anterior pacing pad and place it over the right scapula to eliminate skeletal muscle stimulation.",
+      "Discontinue TCP immediately now that the blood pressure has normalized above 100 mmHg."
+    ],
+    correct: 1,
+    rationale: "Transcutaneous pacing causes painful skeletal muscle contractions and should be treated as a temporary bridge to definitive therapy. The nurse should administer analgesia and sedation (e.g., fentanyl, morphine, midazolam) for comfort while preparing the client for temporary transvenous pacemaker placement (or permanent pacemaker implantation). Lowering the mA below threshold (A) or stopping TCP (D) will cause recurrent bradycardic collapse."
+  },
+ {
+    topic: 'ACLS',
+    q: "During the daily shift check of the unit's emergency crash cart, which finding requires immediate corrective intervention by the nurse before signing off the checklist?",
+    options: [
+      "The plastic breakaway lock on the top medication drawer is intact and matches the logged serial number.",
+      "Two sets of adult multifunction defibrillator pads are present, with an expiration date 8 months from today.",
+      "The defibrillator fails its daily user self-test while unplugged, despite showing full AC wall power when plugged in.",
+      "A rigid cardiac arrest backboard is secured to the back of the cart alongside a portable suction unit."
+    ],
+    correct: 2,
+    rationale: "Crash carts are frequently rolled into hallways, bathrooms, or diagnostic rooms where wall outlets are unavailable during transport. If the defibrillator fails its self-test on battery power, the internal battery is degraded and could fail mid-resuscitation, requiring immediate biomedical replacement. Intact breakaway locks (A), unexpired pads (B), and backboards/suction (D) are standard safety checks."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client goes into cardiac arrest on a medical-surgical unit. As the crash cart arrives at the bedside, the nurse places a rigid cardiac backboard beneath the client's thorax. What is the primary physiological rationale for this crash cart component?",
+    options: [
+      "It prevents cervical spine hyperextension during bag-mask ventilation.",
+      "It eliminates mattress compression so downward force transfers directly to the sternum and heart.",
+      "It insulates the patient from the metal bed frame during biphasic defibrillation.",
+      "It elevates the patient's head by 30 degrees to improve cerebral venous drainage."
+    ],
+    correct: 1,
+    rationale: "Soft hospital mattresses absorb up to 30%–40% of downward compression force, leading to shallow, ineffective compressions. Sliding a rigid cardiac arrest backboard (or activating the bed's firm CPR mode) provides a hard surface beneath the thorax so manual force compresses the heart between the sternum and spine."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client is in pulseless Ventricular Tachycardia. The IV/Medication Nurse prepares Epinephrine from the crash cart's emergency medication tray. Which concentration and dilution are standard for adult IV/IO cardiac arrest administration?",
+    options: [
+      "1 mg/1 mL (1:1,000) administered undiluted via rapid IV push",
+      "1 mg/10 mL (0.1 mg/mL, formerly labeled 1:10,000) prefilled syringe administered IV/IO every 3–5 minutes",
+      "1 mg diluted in 250 mL D5W infused at 2–10 mcg/min during chest compressions",
+      "0.5 mg/10 mL administered every 1 minute until ROSC is achieved"
+    ],
+    correct: 1,
+    rationale: "For adult cardiac arrest, Epinephrine 1 mg is supplied in a 10 mL prefilled syringe (0.1 mg/mL or 1:10,000 concentration) and given IV/IO every 3–5 minutes. The concentrated 1 mg/1 mL (1:1,000) ampule (A) is intended for IM anaphylaxis or dilution into an infusion, while the continuous infusion (C) is used for symptomatic bradycardia or post-arrest hypotension, not pulseless arrest."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client with recurrent, hemodynamically stable monomorphic Ventricular Tachycardia with a pulse is prescribed an intravenous Amiodarone loading infusion rather than a rapid cardiac arrest push. How does the nurse safely administer this non-arrest dose?",
+    options: [
+      "Administer 300 mg rapid IV push over 5 seconds through a 22-gauge hand vein.",
+      "Infuse 150 mg IV over 10 minutes (15 mg/min) via an infusion pump, ideally through a central line or large proximal vein with an in-line filter.",
+      "Administer 150 mg IV push every 3 minutes up to a maximum cumulative dose of 450 mg.",
+      "Infuse 540 mg over the first 6 hours, followed by 360 mg over the next 18 hours."
+    ],
+    correct: 1,
+    rationale: "While pulseless arrest requires a rapid 300 mg IV/IO push, stable VT with a pulse requires 150 mg IV infused over 10 minutes to prevent severe hypotension and bradycardia caused by rapid administration and the drug's vasoactive solvent. Continuous infusions should use a central venous catheter (due to severe peripheral phlebitis risk) and an in-line filter. Note that maintenance is 1 mg/min for 6 hours (360 mg), then 0.5 mg/min for 18 hours (540 mg)—not the reverse (D)."
+  },
+  {
+    topic: 'ACLS',
+    q: "During a Code Blue for refractory Ventricular Fibrillation, Amiodarone is unavailable on the unit, so the Team Leader orders Lidocaine as the alternative antiarrhythmic for an 80-kg client. Which dosing regimen correctly applies ACLS Lidocaine guidelines?",
+    options: [
+      "Initial bolus of 80–120 mg IV/IO, followed by 40–60 mg every 5–10 minutes up to a maximum total dose of 240 mg",
+      "Initial bolus of 300 mg IV/IO, followed by 150 mg in 3–5 minutes",
+      "Initial bolus of 40 mg IV/IO, followed by 80 mg every 3 minutes up to 400 mg",
+      "Continuous infusion of 10–20 mg/min without an initial loading bolus"
+    ],
+    correct: 0,
+    rationale: "Lidocaine is dosed by weight: 1–1.5 mg/kg IV/IO initially (80 kg × 1 to 1.5 mg/kg = 80–120 mg), followed by repeat boluses of 0.5–0.75 mg/kg (40–60 mg) every 5–10 minutes to a maximum cumulative dose of 3 mg/kg (240 mg). Option B is Amiodarone dosing."
+  },
+  {
+    topic: 'ACLS',
+    q: "Following successful resuscitation from refractory Ventricular Fibrillation using Lidocaine, a 76-year-old client with decompensated heart failure and hepatic congestion is started on a continuous Lidocaine maintenance infusion at 3 mg/min. Which assessment finding requires immediate discontinuation or reduction of the infusion?",
+    options: [
+      "Occasional unifocal premature ventricular contractions (PVCs)",
+      "New-onset slurred speech, perioral numbness, confusion, and muscle twitching",
+      "Heart rate of 78 bpm with a PR interval of 0.16 seconds",
+      "Mild dry mouth and flushed facial skin"
+    ],
+    correct: 1,
+    rationale: "Lidocaine is metabolized by the liver; clients with impaired hepatic blood flow (such as heart failure, shock, cirrhosis, or advanced age) have markedly reduced clearance and rapidly develop central nervous system toxicity. Early neurotoxicity manifests as perioral numbness/paresthesias, slurred speech, tinnitus, confusion, and muscle twitching, which precede generalized seizures and cardiovascular collapse."
+  },
+  {
+    topic: 'ACLS',
+    q: "A 54-year-old client presents with symptomatic sinus bradycardia (HR 36 bpm, BP 78/44 mmHg, diaphoresis, and dizziness). Under current AHA ACLS guidelines, what is the correct initial dose, repeat interval, and maximum cumulative dose of Atropine Sulfate?",
+    options: [
+      "0.5 mg IV every 1–2 minutes to a maximum total dose of 2 mg",
+      "1 mg IV bolus every 3–5 minutes to a maximum total dose of 3 mg",
+      "0.25 mg IV push once, followed by a continuous infusion at 1–4 mg/min",
+      "2 mg IV push every 5 minutes without a maximum cumulative limit"
+    ],
+    correct: 1,
+    rationale: "Current AHA ACLS guidelines recommend Atropine 1 mg IV bolus every 3–5 minutes, up to a maximum total dose of 3 mg for symptomatic bradycardia. Doses smaller than 0.5 mg are strictly avoided because low doses can cause a paradoxical vagomimetic slowing of the heart rate."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client with an acute inferior myocardial infarction develops symptomatic bradycardia (HR 42 bpm, BP 82/50 mmHg) and is given Atropine 1 mg IV. Why must the nurse monitor this client closely for chest pain and ST-segment changes immediately after administration?",
+    options: [
+      "Atropine causes severe coronary artery vasospasm via alpha-1 receptor stimulation.",
+      "Atropine blocks vagal tone, which can trigger reflex tachycardia and markedly increase myocardial oxygen demand, worsening ischemia or infarct size.",
+      "Atropine induces profound systemic hypotension by dilating venous capacitance vessels.",
+      "Atropine prolongs the QT interval, directly triggering Torsades de Pointes."
+    ],
+    correct: 1,
+    rationale: "In acute myocardial ischemia or infarction, increasing the heart rate via parasympathetic blockade raises myocardial oxygen consumption, which can worsen myocardial ischemia or extend infarct size. Atropine should be used cautiously in acute coronary syndromes."
+  },
+  {
+    topic: 'ACLS',
+    q: "A hemodynamically stable client presents with regular, narrow-complex Supraventricular Tachycardia (SVT) at a rate of 192 bpm unresponsive to vagal maneuvers. Which nursing action is essential when administering the initial 6 mg dose of Adenosine?",
+    options: [
+      "Dilute Adenosine 6 mg in 50 mL D5W and infuse over 5 minutes to prevent transient asystole.",
+      "Administer 6 mg rapid IV push over 1–3 seconds through the most proximal IV site, followed immediately by a rapid 20 mL normal saline flush.",
+      "Administer via a foot vein and keep the lower extremity flat for 2 minutes after injection.",
+      "Inform the client that they will feel an immediate burst of energy and mild euphoria."
+    ],
+    correct: 1,
+    rationale: "Adenosine has an ultra-short half-life of less than 10 seconds because it is rapidly cleared by red blood cells and vascular endothelium. To reach the coronary circulation before degradation, it must be given as a rapid IV push over 1–3 seconds into the closest proximal IV port, immediately followed by a rapid 20 mL normal saline flush (often using a two-syringe/stopcock technique)."
+  },
+  {
+    topic: 'ACLS',
+    q: "Immediately after receiving Adenosine 6 mg rapid IV push for SVT, a client's telemetry monitor displays a flat line (asystole) for 7 seconds, and the client gasps and reports chest tightness and facial flushing. What is the nurse's priority action?",
+    options: [
+      "Immediately initiate chest compressions and prepare to shock at 200 Joules.",
+      "Continue continuous ECG recording and reassure the client, as brief self-limiting asystole and flushing are expected transient effects of Adenosine.",
+      "Administer Atropine 1 mg IV push immediately to reverse the prolonged AV block.",
+      "Administer Naloxone 2 mg IV push to reverse acute bronchospasm."
+    ],
+    correct: 1,
+    rationale: "Adenosine works by inducing a transient AV nodal block, which commonly causes a brief period of asystole (up to 10–15 seconds), along with transient facial flushing, dyspnea, and chest pressure. Because its half-life is <10 seconds, these effects resolve spontaneously as sinus rhythm resumes; the nurse should record a continuous rhythm strip and reassure the client rather than initiating CPR."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client with severe asthma who takes daily oral Theophylline develops regular narrow-complex SVT (HR 184 bpm, BP 118/74 mmHg). Which medication precaution applies to this client?",
+    options: [
+      "Adenosine is contraindicated because Theophylline causes fatal hyperkalemia when combined with Adenosine.",
+      "Theophylline is a methylxanthine that competitively antagonizes Adenosine receptors, meaning higher doses of Adenosine may be required to convert the rhythm (and bronchospasm risk must be monitored).",
+      "Adenosine will have a prolonged 30-minute half-life due to hepatic enzyme inhibition by Theophylline.",
+      "Only 1 mg of Adenosine should be given to prevent permanent complete heart block."
+    ],
+    correct: 1,
+    rationale: "Methylxanthines (theophylline and caffeine) competitively block adenosine receptors, antagonizing Adenosine's therapeutic effect so larger doses may be needed. Conversely, dipyridamole and carbamazepine potentiate Adenosine (requiring a reduced 3 mg dose), as does a denervated transplanted heart. Additionally, Adenosine can provoke mild bronchospasm in asthmatics."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client with chronic kidney disease misses two hemodialysis sessions and suffers a cardiac arrest. Prior to arrest, labs showed a serum potassium of 7.4 mEq/L, tall peaked T waves, and widened QRS complexes. Which medication is administered IV to immediately protect the myocardium from potassium-induced excitability?",
+    options: [
+      "Regular Insulin 10 units IV with Dextrose 50%",
+      "Calcium Chloride 10% (500 mg–1 g) IV/IO",
+      "Furosemide 40 mg IV push",
+      "Sodium Polystyrene Sulfonate (Kayexalate) via nasogastric tube"
+    ],
+    correct: 1,
+    rationale: "Calcium Chloride (1 g IV/IO) directly antagonizes potassium's toxic depolarization of cardiac cell membranes within 1–3 minutes, stabilizing the myocardium without changing serum potassium levels. Insulin/dextrose (A) shifts potassium intracellularly over 15–30 minutes, while loop diuretics (C) and cation-exchange resins (D) slowly excrete potassium and are ineffective during cardiac arrest."
+  },
+  {
+    topic: 'ACLS',
+    q: "During a resuscitation for hyperkalemic cardiac arrest, the Team Leader orders both Calcium Chloride 1 g IV and Sodium Bicarbonate 50 mEq IV. Which administration rule is critical for the IV/Medication Nurse to follow?",
+    options: [
+      "Mix both medications together in a single 50 mL syringe to deliver them simultaneously.",
+      "Administer them through separate IV lines—or flush thoroughly with normal saline between drugs—because mixing Calcium Chloride and Sodium Bicarbonate forms an insoluble calcium carbonate precipitate.",
+      "Administer Sodium Bicarbonate with Epinephrine in the same piggyback tubing to enhance alpha-receptor binding.",
+      "Dilute Calcium Chloride in Lactated Ringer's solution before pushing."
+    ],
+    correct: 1,
+    rationale: "Sodium Bicarbonate is chemically incompatible with both Calcium Chloride (forming an insoluble white calcium carbonate chalk precipitate that will occlude the catheter or embolize) and catecholamines like Epinephrine/Norepinephrine (alkaline pH inactivates catecholamines). Always flush the line well with normal saline before and after Sodium Bicarbonate or use separate lumens."
+  },
+  {
+    topic: 'ACLS',
+    q: "A nurse is reviewing ACLS guidelines regarding Sodium Bicarbonate (1 mEq/kg IV) during adult cardiac arrest. In which clinical scenario is Sodium Bicarbonate specifically indicated rather than avoided?",
+    options: [
+      "Routine administration after every 10 minutes of CPR to counteract respiratory acidosis",
+      "Cardiac arrest caused by tricyclic antidepressant (TCA) overdose with QRS widening, severe hyperkalemia, or known preexisting metabolic acidosis",
+      "Lactic acidosis with an arterial blood gas pH of 7.28 during the first 3 minutes of arrest",
+      "Uncomplicated Ventricular Fibrillation arrest in a client with normal baseline electrolytes"
+    ],
+    correct: 1,
+    rationale: "Routine use of Sodium Bicarbonate in cardiac arrest is not recommended because it generates CO2, worsens intracellular acidosis, shifts the oxyhemoglobin curve left, and causes hypernatremia/hyperosmolarity. It is reserved for special resuscitation situations: tricyclic antidepressant (sodium-channel blocker) toxicity, severe hyperkalemia, and preexisting severe metabolic acidosis (pH < 7.15–7.20)."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client with a history of chronic alcohol use disorder and severe hypomagnesemia (0.9 mEq/L) develops polymorphic Ventricular Tachycardia that twists around the isoelectric baseline (Torsades de Pointes) and loses their pulse. After initiating CPR and defibrillation, which medication order should the nurse prioritize?",
+    options: [
+      "Magnesium Sulfate 1–2 g IV/IO diluted in 10 mL D5W or NS",
+      "Adenosine 12 mg rapid IV push",
+      "Calcium Chloride 1 g IV push",
+      "Atropine Sulfate 1 mg IV push"
+    ],
+    correct: 0,
+    rationale: "Magnesium Sulfate (1–2 g IV/IO) is the specific treatment of choice for Torsades de Pointes (polymorphic VT associated with a prolonged QT interval). Magnesium stabilizes myocardial membranes and terminates early afterdepolarizations. (Note: Magnesium is not recommended for routine cardiac arrest with a normal QT interval)."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client who is not in cardiac arrest is receiving an IV Magnesium Sulfate infusion for recurrent episodes of Torsades de Pointes. Which assessment finding indicates developing Magnesium toxicity and requires stopping the infusion?",
+    options: [
+      "Hyperactive patellar deep tendon reflexes (4+) and clonus",
+      "Loss of patellar deep tendon reflexes, respiratory rate of 8 breaths/min, and sudden hypotension",
+      "Sinus tachycardia at 124 bpm with a blood pressure of 158/92 mmHg",
+      "Severe agitation, tremors, and hyperthermia"
+    ],
+    correct: 1,
+    rationale: "Magnesium acts as a central nervous system and neuromuscular depressant. The earliest clinical sign of hypermagnesemia (toxicity) is loss of deep tendon reflexes (hyporeflexia), followed by respiratory depression, bradycardia, heart block, and hypotension. (Calcium gluconate/chloride is the antidote for severe magnesium toxicity)."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client with post-cardiac arrest hypotension (BP 76/42 mmHg, MAP 53 mmHg) unresponsive to IV fluid boluses is started on a continuous Norepinephrine (Levophed) infusion. Which nursing intervention is the highest safety priority during administration?",
+    options: [
+      "Infuse through a distal dorsal hand vein to allow easy visualization of skin color.",
+      "Infuse via a central venous catheter (or large proximal vein) on a smart infusion pump, and inspect the site frequently for blanching, coolness, or extravasation.",
+      "Titrate the infusion upward by 10 mcg/min every 30 seconds until systolic BP reaches 160 mmHg.",
+      "Administer IV bolus pushes directly from the Norepinephrine infusion bag during transient BP dips."
+    ],
+    correct: 1,
+    rationale: "Norepinephrine is a potent alpha-1 vasoconstrictor that causes severe tissue ischemia and necrosis (sloughing) if it extravasates into subcutaneous tissue. It must be delivered via a central venous line (or dedicated large-bore proximal IV) using an infusion pump. If extravasation occurs, the infusion is stopped immediately and Phentolamine (Regitine) is infiltrated locally into the blanched tissue."
+  },
+  {
+    topic: 'ACLS',
+    q: "Emergency medical services bring in an unresponsive 26-year-old client found with pinpoint pupils, cyanosis, a respiratory rate of 4 breaths/min, and a weak carotid pulse at 54 bpm. Suspecting opioid overdose, the nurse administers Naloxone 0.4 mg IV. Within 2 minutes, the client's respiratory rate increases to 16/min, but 25 minutes later the client becomes somnolent again with a respiratory rate of 7/min. Why did this occur?",
+    options: [
+      "The client developed an acute anaphylactic reaction to Naloxone.",
+      "Naloxone has a shorter elimination half-life (30–60 minutes) than most opioids, causing recurrent respiratory depression as Naloxone wears off.",
+      "Naloxone permanently depleted the client's central respiratory drive centers.",
+      "The client experienced a delayed hemorrhagic stroke from rapid opioid reversal."
+    ],
+    correct: 1,
+    rationale: "Naloxone competitively blocks opioid receptors to reverse respiratory arrest, with a typical initial dose of 0.4–2 mg IV/IO/IM/IN titrated to restore adequate spontaneous ventilation without precipitating violent acute withdrawal. Because Naloxone's duration of action (30–60 minutes) is much shorter than long-acting opioids (such as fentanyl patches, methadone, or extended-release oxycodone), renarcotization is common and requires continuous respiratory monitoring and repeat dosing or infusion."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client undergoing conscious sedation for a bedside cardioversion becomes apneic and unresponsive after receiving IV Midazolam. Before administering Flumazenil to reverse the benzodiazepine, which finding in the client's medical history constitutes an absolute contraindication to Flumazenil?",
+    options: [
+      "Mild chronic obstructive pulmonary disease (COPD)",
+      "Concurrent tricyclic antidepressant (TCA) overdose or chronic daily benzodiazepine use for a seizure disorder",
+      "Well-controlled primary hypertension on Lisinopril",
+      "Allergy to shellfish and iodinated contrast dye"
+    ],
+    correct: 1,
+    rationale: "Flumazenil is a competitive benzodiazepine receptor antagonist, but it carries a Black Box Warning: rapid reversal in clients with co-ingested tricyclic antidepressants (or other pro-convulsant drugs) or chronic benzodiazepine dependence/seizure disorders removes the seizure-suppressing effect of benzodiazepines and can trigger refractory status epilepticus and fatal arrhythmias. In mixed/unknown overdoses, airway support (bag-mask ventilation) is safer than Flumazenil."
+  },
+  {
+    topic: 'ACLS',
+    q: "A client in cardiac arrest has no peripheral IV access, and two intraosseous attempts fail due to bilateral tibial fractures. While awaiting central venous placement, the physician orders Endotracheal Tube (ETT) administration of Epinephrine. Based on ACLS pharmacology principles, how does ETT dosing compare to standard IV/IO dosing?",
+    options: [
+      "The ETT dose is identical to the IV dose (1 mg undiluted).",
+      "The ETT dose is 2 to 2.5 times higher than the IV dose (2–2.5 mg) diluted in 5–10 mL of sterile water or normal saline, followed by several brisk ventilations.",
+      "Only Amiodarone and Sodium Bicarbonate can be administered via the endotracheal tube.",
+      "ETT drug administration produces faster and more predictable peak plasma levels than IV administration."
+    ],
+    correct: 1,
+    rationale: "Although current AHA guidelines strongly favor IV or IO access over the endotracheal route due to erratic absorption, if ETT administration is used as a last resort, only specific lipid-soluble drugs—remembered by the mnemonic NAVEL (Naloxone, Atropine, Vasopressin, Epinephrine, Lidocaine)—can be given via ETT. The dose must be 2–2.5 times the IV dose (e.g., Epinephrine 2–2.5 mg) diluted in 5–10 mL of normal saline or sterile water, followed by vigorous bag-mask ventilations to disperse the drug into the alveoli."
+  },       
 ];
 
 
-
-
-        // Hemodynamics
-        //
     // --- QUIZ STATE VARIABLES ---
 let currentQuestions = [];
     let currentIndex = 0;
