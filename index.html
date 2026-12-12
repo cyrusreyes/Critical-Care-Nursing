@@ -241,6 +241,12 @@
                 <div class="topic-count">80 Questions</div>
                 <div class="topic-desc">ACLS, CODE BLUE, CABD, 5 H's & 5 T's (SvO2)</div>
             </div>
+            <div class="topic-card" onclick="startQuiz('SHOCK', 'SHOCK')">
+                <div class="topic-icon">🧠</div>
+                <div class="topic-title">Shock and MODS</div>
+                <div class="topic-count">50 Questions</div>
+                <div class="topic-desc">SHOCK, Multiple Organ Failure (SvO2)</div>
+            </div>  
         </div>
         
         <h3 style="margin-top: 30px;">Session History / Leaderboard</h3>
@@ -6482,6 +6488,606 @@ topic: 'ecg',
     ],
     correct: 1,
     rationale: "Although current AHA guidelines strongly favor IV or IO access over the endotracheal route due to erratic absorption, if ETT administration is used as a last resort, only specific lipid-soluble drugs—remembered by the mnemonic NAVEL (Naloxone, Atropine, Vasopressin, Epinephrine, Lidocaine)—can be given via ETT. The dose must be 2–2.5 times the IV dose (e.g., Epinephrine 2–2.5 mg) diluted in 5–10 mL of normal saline or sterile water, followed by vigorous bag-mask ventilations to disperse the drug into the alveoli."
+  }, 
+{
+    topic: 'SHOCK',
+    q: "A critical care nurse is explaining the foundational cellular pathophysiology of shock to a newly hired graduate nurse. Which statement by the graduate nurse indicates an accurate understanding of what occurs across all shock states?",
+    options: [
+      "Shock is primarily defined by a systolic blood pressure reading below 90 mm Hg.",
+      "Cellular hypoperfusion forces cells to switch from aerobic to anaerobic metabolism, generating excess lactic acid and depleting ATP.",
+      "During the initial stage of shock, widespread vasodilation occurs regardless of the underlying etiology.",
+      "A mixed venous oxygen saturation (SvO2) greater than 75% is the earliest universal indicator of tissue hypoxia."
+    ],
+    correct: 1,
+    rationale: "Regardless of the initiating cause, all shock states result in inadequate tissue perfusion and an imbalance between cellular oxygen supply and demand. Deprived of oxygen, cells shift from aerobic respiration (in the mitochondria) to anaerobic metabolism, producing minimal adenosine triphosphate (ATP) and large amounts of lactic acid, leading to metabolic acidosis and failure of the sodium-potassium pump. Vital sign changes such as hypotension do not define shock and are often late signs. Initial compensatory mechanisms typically trigger vasoconstriction rather than vasodilation, except in distributive shock. SvO2 decreases (<60%) in most shock states due to increased tissue oxygen extraction; it is only elevated early in septic shock."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A nurse is assessing a trauma client who is in the compensatory stage of shock. Which arterial blood gas (ABG) result and corresponding physiologic mechanism should the nurse anticipate during this stage?",
+    options: [
+      "pH 7.28, PaCO2 52 mm Hg, HCO3- 24 mEq/L due to hypoventilation and respiratory depression",
+      "pH 7.49, PaCO2 29 mm Hg, HCO3- 23 mEq/L due to sympathetic-induced hyperventilation",
+      "pH 7.22, PaCO2 36 mm Hg, HCO3- 15 mEq/L due to profound lactic acidemia",
+      "pH 7.36, PaCO2 40 mm Hg, HCO3- 24 mEq/L because cellular oxygen delivery remains completely normal"
+    ],
+    correct: 1,
+    rationale: "During the compensatory stage of shock, stimulation of aortic and carotid chemoreceptors and the sympathetic nervous system increases respiratory rate and depth (tachypnea/hyperpnea) to improve oxygenation. Blowing off carbon dioxide produces respiratory alkalosis (pH > 7.45, PaCO2 < 35 mm Hg). Respiratory acidosis and severe metabolic/lactic acidosis occur later during the progressive and refractory stages as compensatory mechanisms fail. Cellular oxygen delivery is already threatened in the initial and compensatory stages, even when blood pressure appears normal."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A nurse is reviewing the hemodynamic profile of an acutely ill client via a pulmonary artery catheter: Cardiac Index (CI): 1.8 L/min/m², Right Atrial Pressure (RAP): 1 mm Hg, Pulmonary Artery Occlusion Pressure (PAOP): 4 mm Hg, and Systemic Vascular Resistance (SVR): 1,680 dynes/sec/cm⁻⁵. Which clinical interpretation is most consistent with these hemodynamic findings?",
+    options: [
+      "Early hyperdynamic septic shock",
+      "Left ventricular cardiogenic shock",
+      "Hypovolemic shock",
+      "Neurogenic shock"
+    ],
+    correct: 2,
+    rationale: "Low cardiac index (normal: 2.5–4.2 L/min/m²) paired with low right- and left-sided filling pressures (normal RAP: 2–6 mm Hg; normal PAOP: 8–12 mm Hg) indicates depleted intravascular volume (decreased preload). Elevated SVR (normal: 770–1,500 dynes/sec/cm⁻⁵) reflects compensatory peripheral vasoconstriction. Early septic shock presents with high CO/CI and low SVR. Cardiogenic shock presents with elevated RAP and PAOP due to ventricular backup. Neurogenic shock presents with low SVR due to loss of sympathetic tone."
+  },
+  {
+    topic: 'SHOCK',
+    q: "When evaluating early hemodynamic deterioration in a critically ill client before overt hypotension or a drop in cardiac output (CO) occurs, which parameter serves as an earlier warning sign of an impending low-flow shock state?",
+    options: [
+      "Systolic blood pressure (SBP)",
+      "Stroke volume index (SVI)",
+      "Central venous oxygen saturation (ScvO2)",
+      "Serum creatinine"
+    ],
+    correct: 1,
+    rationale: "Stroke volume (SV) and stroke volume index (SVI) decrease before cardiac output falls because compensatory tachycardia (CO = HR × SV) initially preserves total blood flow. Monitoring SVI provides an earlier warning of falling preload or contractility. SBP and ScvO2 can remain normal while tachycardia compensates for falling stroke volume. Elevated serum creatinine is a later sign of renal hypoperfusion."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A nurse is caring for four clients in the emergency department. Which client is experiencing relative hypovolemia rather than absolute hypovolemia?",
+    options: [
+      "A 32-year-old with severe diarrhea and vomiting from acute gastroenteritis",
+      "A 45-year-old with massive ascites and third-spacing from acute pancreatitis",
+      "A 28-year-old experiencing widespread vasodilation and increased vascular capacitance following a bee sting",
+      "A 60-year-old with active upper gastrointestinal bleeding from ruptured esophageal varices"
+    ],
+    correct: 2,
+    rationale: "Relative hypovolemia occurs when vasodilation increases the capacity of the vascular bed without an actual physical loss of fluid from the body, making the existing circulating volume insufficient to fill the expanded vasculature (seen in anaphylaxis, sepsis, and neurogenic shock). Gastroenteritis, third-spacing into the peritoneal/interstitial space, and hemorrhage all represent absolute hypovolemia, where fluid or blood physically leaves the intravascular compartment."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A trauma client arrives in the emergency department following a motor vehicle collision with an estimated blood loss of 1,100 mL (22% of total blood volume). Which set of clinical findings should the nurse expect to observe?",
+    options: [
+      "Heart rate 88 bpm, blood pressure 124/80 mm Hg, urine output 45 mL/hr, slightly anxious",
+      "Heart rate 114 bpm, blood pressure 110/88 mm Hg, respiratory rate 26 breaths/min, urine output 25 mL/hr",
+      "Heart rate 134 bpm, blood pressure 82/50 mm Hg, cold ashen skin, urine output 10 mL/hr, confused",
+      "Heart rate 148 bpm, blood pressure 64/38 mm Hg, mottled cyanotic skin, anuria, lethargic"
+    ],
+    correct: 1,
+    rationale: "An estimated blood loss of 750–1,500 mL (15%–30%) corresponds to Class II (Compensatory) Hypovolemic Shock. Hallmark manifestations include tachycardia (100–120 bpm), a relatively normal systolic BP with a narrowed pulse pressure (due to elevated diastolic BP from vasoconstriction), tachypnea (20–30 breaths/min), mild anxiety/restlessness, and oliguria (20–30 mL/hr). The other options correspond to Class I (<15% loss), Class III (30%–40% loss), and Class IV (>40% loss)."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client in Class III hemorrhagic shock (35% blood volume loss) is admitted to the trauma bay. Which priority interventions should the nurse anticipate implementing immediately?",
+    options: [
+      "Insert two large-bore (14- to 16-gauge) peripheral IV catheters, administer warmed isotonic crystalloid boluses alongside packed red blood cells (PRBCs), and insert an indwelling urinary catheter to monitor hourly urine output.",
+      "Initiate a continuous norepinephrine infusion prior to fluid administration to raise systolic BP and place the client in high-Fowler's position.",
+      "Restrict intravenous fluids to 50 mL/hr and administer oral electrolyte solutions while waiting for blood typing.",
+      "Place the client in Trendelenburg position and administer high-dose furosemide to preserve renal tubular flow."
+    ],
+    correct: 0,
+    rationale: "Class III hemorrhagic shock (1,500–2,000 mL loss) requires immediate large-bore IV access for rapid resuscitation with both warmed isotonic crystalloids and blood products to restore intravascular volume and oxygen-carrying capacity while preventing hypothermia. Hourly urine output via an indwelling catheter is a primary indicator of renal and end-organ perfusion. Vasopressors like norepinephrine are contraindicated in untreated hypovolemic shock because vasoconstricting an empty vascular bed worsens tissue ischemia."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client with hypovolemic shock due to blunt abdominal trauma receives a rapid 1,000 mL bolus of 0.9% sodium chloride. Initially, the client's blood pressure improves from 84/52 mm Hg to 108/68 mm Hg, and heart rate decreases from 128 bpm to 104 bpm. Thirty minutes later, when fluids are slowed to a maintenance rate, the blood pressure drops back to 86/54 mm Hg. How should the nurse interpret this response pattern?",
+    options: [
+      "The client is a \"rapid responder\" and only requires maintenance IV fluids.",
+      "The client is a \"transient responder,\" indicating ongoing blood loss or inadequate resuscitation requiring blood transfusion and surgical evaluation.",
+      "The client has entered the irreversible refractory stage of shock.",
+      "The client is experiencing fluid volume overload from the crystalloid bolus."
+    ],
+    correct: 1,
+    rationale: "According to trauma resuscitation response patterns, transient responders improve initially with a crystalloid bolus but deteriorate when fluids are slowed. This indicates ongoing hemorrhage or under-resuscitation and necessitates continued volume replacement, blood product administration, and immediate evaluation for definitive surgical hemostasis. Rapid responders remain hemodynamically stable after the initial bolus. Refractory shock shows no response to therapy. Fluid overload would present with elevated filling pressures and crackles, not recurrent hypotension."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A nurse is monitoring laboratory trends for a client admitted 2 hours ago with acute gastrointestinal hemorrhage. Which finding requires careful interpretation because it may initially appear falsely normal despite significant acute blood loss?",
+    options: [
+      "Serum lactate level",
+      "Hematocrit and hemoglobin",
+      "Arterial base deficit",
+      "Urine specific gravity"
+    ],
+    correct: 1,
+    rationale: "In acute hemorrhage, whole blood (both red blood cells and plasma) is lost in equal proportions. Consequently, initial hemoglobin and hematocrit values may appear normal until interstitial fluid shifts into the intravascular space or IV crystalloids cause hemodilution over the next 24–72 hours. Serum lactate and base deficit rise rapidly with cellular hypoperfusion, and urine specific gravity increases early as ADH and aldosterone conserve water."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A nurse is assessing a client in Class IV hypovolemic shock who has lost >40% of circulating blood volume. Which assessment finding signals that compensatory mechanisms have failed and the client is entering the refractory stage?",
+    options: [
+      "Full, bounding peripheral pulses with warm, flushed skin",
+      "Widened pulse pressure with a diastolic blood pressure of 40 mm Hg",
+      "Mottled, cyanotic skin, absent peripheral pulses, anuria, and progression from agitation to unresponsiveness",
+      "Respiratory alkalosis with a urine output of 28 mL/hr"
+    ],
+    correct: 2,
+    rationale: "Class IV (>2,000 mL loss) represents severe, refractory shock where extreme vasoconstriction and cellular ATP depletion produce cold, mottled, cyanotic skin, absent peripheral pulses, negligible urine output (anuria), severe metabolic/lactic acidosis, and profound cerebral hypoperfusion (lethargy/coma). Warm flushed skin and widened pulse pressure occur in early hyperdynamic septic shock. Respiratory alkalosis and urine output of 20–30 mL/hr occur in Class II compensatory shock."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client recovering from severe hemorrhagic shock has a mean arterial pressure (MAP) of 68 mm Hg and a heart rate of 94 bpm following resuscitation. Which nursing assessment finding best confirms that cellular tissue oxygenation has been successfully restored?",
+    options: [
+      "Systolic blood pressure increases by 10 mm Hg",
+      "Serial serum lactate levels trend downward toward normal (<2 mmol/L)",
+      "Central venous pressure (CVP) rises from 2 mm Hg to 4 mm Hg",
+      "Hemoglobin increases from 7.8 g/dL to 8.5 g/dL"
+    ],
+    correct: 1,
+    rationale: "Serum lactate directly reflects anaerobic metabolism and cellular dysoxia. Serial clearance (normalization) of serum lactate is the most reliable resuscitation endpoint confirming that oxygen delivery is meeting tissue metabolic demand. Macro-hemodynamic numbers like SBP, CVP, and hemoglobin can improve while microcirculatory hypoperfusion and cellular hypoxia persist."
+  },
+  {
+    topic: 'SHOCK',
+    q: "Which condition places a client at highest risk for developing non-hemorrhagic absolute hypovolemic shock via internal fluid sequestration?",
+    options: [
+      "Uncontrolled essential hypertension",
+      "Acute severe pancreatitis with peritonitis",
+      "Complete third-degree atrioventricular heart block",
+      "Cervical spinal cord transection at C4"
+    ],
+    correct: 1,
+    rationale: "Acute pancreatitis and peritonitis trigger intense local and systemic inflammation that increases capillary permeability, causing massive amounts of plasma, protein, and electrolytes to shift out of the intravascular space into the interstitial and peritoneal spaces (\"third-spacing\"). Hypertension does not cause hypovolemia. Third-degree heart block causes rhythmic cardiogenic shock. Cervical spinal cord injury causes neurogenic (distributive) shock."
+  },
+  {
+    topic: 'SHOCK',
+    q: "Regarding the prognosis of hypovolemic shock, which factor is the single strongest determinant of client survival?",
+    options: [
+      "The client's baseline body mass index (BMI) prior to injury",
+      "Rapid identification and control of the source of volume loss before irreversible cellular injury occurs",
+      "Early initiation of high-dose dopamine to maintain systolic blood pressure above 120 mm Hg",
+      "Maintaining the hematocrit strictly above 42% during the first hour of resuscitation"
+    ],
+    correct: 1,
+    rationale: "Prognosis in hypovolemic shock is favorable when the underlying cause of fluid or blood loss is rapidly stopped and intravascular volume is restored during the compensatory stage. Once prolonged tissue ischemia triggers refractory shock, acute tubular necrosis, DIC, and MODS, mortality rises dramatically. BMI is not the primary determinant, high-dose vasopressors worsen tissue ischemia in hypovolemia, and over-transfusing to a hematocrit >42% increases blood viscosity."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client is admitted to the cardiac care unit with an acute anterior wall ST-elevation myocardial infarction (STEMI). What pathophysiologic threshold of left ventricular myocardial damage most commonly precipitates cardiogenic shock?",
+    options: [
+      "Damage to 10%–15% of the left ventricle",
+      "Damage to 20%–25% of the left ventricle",
+      "Damage to ≥40% of the left ventricle",
+      "Damage limited exclusively to the right atrium"
+    ],
+    correct: 2,
+    rationale: "Cardiogenic shock typically occurs when an acute myocardial infarction (or cumulative ischemic events) destroys 40% or more of the functional left ventricular myocardium, resulting in severe pump failure, reduced stroke volume, and inadequate systemic perfusion. Smaller infarcts (10%–25%) generally do not cause catastrophic pump failure unless accompanied by acute mechanical complications such as papillary muscle or septal rupture. Isolated right atrial damage does not cause left ventricular cardiogenic shock."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A nurse is assessing a client who developed cardiogenic shock following a massive myocardial infarction. Which cluster of assessment findings is characteristic of this condition?",
+    options: [
+      "Warm, flushed skin; bounding pulses; PAOP 6 mm Hg; and cardiac index 4.6 L/min/m²",
+      "Cool, pale, clammy skin; bibasilar pulmonary crackles; jugular venous distention (JVD); S3 gallop; and PAOP 24 mm Hg",
+      "Flat neck veins; clear lung sounds; RAP 1 mm Hg; and narrowed pulse pressure",
+      "Bradycardia; warm, dry skin; poikilothermia; and SVR 580 dynes/sec/cm⁻⁵"
+    ],
+    correct: 1,
+    rationale: "Cardiogenic shock combines forward low-output signs (cool, clammy skin, hypotension, oliguria) with backward congestion signs: left ventricular failure backs blood into the lungs (crackles, dyspnea, S3 gallop, elevated PAOP >18 mm Hg) and right ventricular failure backs blood into the systemic venous system (JVD, elevated RAP). Warm flushed skin and high CI describe early septic shock; flat neck veins and low filling pressures describe hypovolemic shock; bradycardia and low SVR describe neurogenic shock."
+  },
+  {
+    topic: 'SHOCK',
+    q: "Why do compensatory sympathetic nervous system mechanisms create a life-threatening downward spiral in a client experiencing cardiogenic shock?",
+    options: [
+      "Compensatory vasodilation reduces coronary artery filling pressure during diastole.",
+      "Compensatory vasoconstriction increases afterload and tachycardia increases myocardial oxygen demand on an already ischemic heart.",
+      "Compensatory bradycardia decreases cardiac output and causes pulmonary vascular collapse.",
+      "Compensatory inhibition of the RAAS causes profound diuresis and dehydration."
+    ],
+    correct: 1,
+    rationale: "When cardiac output drops, baroreceptors trigger catecholamine release, causing peripheral vasoconstriction (increasing afterload, which forces the failing ventricle to pump against higher resistance) and tachycardia (shortening diastole when coronary arteries fill and raising myocardial oxygen consumption). This worsens ischemia and further reduces contractility. Compensatory mechanisms cause vasoconstriction, tachycardia, and RAAS activation—not vasodilation, bradycardia, or RAAS inhibition."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client with cardiogenic shock has a blood pressure of 84/56 mm Hg (MAP 65 mm Hg), cardiac index of 1.7 L/min/m², PAOP of 22 mm Hg, and SVR of 1,750 dynes/sec/cm⁻⁵. Which medication order should the nurse anticipate as the primary pharmacologic intervention to improve myocardial contractility without drastically increasing heart rate or afterload?",
+    options: [
+      "Dobutamine continuous IV infusion",
+      "Phenylephrine continuous IV infusion",
+      "Rapid 1,000 mL bolus of 0.9% sodium chloride",
+      "Metoprolol 5 mg IV push"
+    ],
+    correct: 0,
+    rationale: "Dobutamine is a beta-1 selective positive inotrope that increases myocardial contractility and stroke volume while mildly reducing SVR, making it ideal for cardiogenic shock once adequate perfusion pressure is supported. Phenylephrine is a pure alpha-1 vasoconstrictor that increases afterload and worsens pump failure. A 1,000 mL fluid bolus would worsen acute pulmonary edema given the PAOP of 22 mm Hg. IV beta-blockers (metoprolol) are contraindicated in acute cardiogenic shock because they depress contractility."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client in cardiogenic shock remains hypotensive (BP 78/48 mm Hg) with refractory myocardial ischemia despite inotropic and vasopressor therapy. An intra-aortic balloon pump (IABP) is inserted. How does the IABP support the failing heart?",
+    options: [
+      "It inflates during ventricular systole to push blood forward into the coronary arteries and deflates during diastole.",
+      "It inflates during ventricular diastole to augment coronary artery perfusion and deflates just before systole to decrease afterload.",
+      "It continuously pumps oxygenated blood from the left atrium directly into the femoral artery.",
+      "It eliminates the need for anticoagulation and invasive arterial pressure monitoring."
+    ],
+    correct: 1,
+    rationale: "Using counterpulsation, the IABP balloon inflates at the onset of diastole (increasing aortic diastolic pressure and augmenting coronary artery perfusion) and deflates immediately before systole (creating a vacuum effect that decreases left ventricular afterload and myocardial oxygen workload). Inflating during systole would obstruct ventricular ejection. Continuous pump flow from the left atrium to the femoral artery describes a VAD or ECMO, not an IABP, and IABPs require anticoagulation and arterial line monitoring."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A nurse is caring for a client who developed sudden cardiogenic shock 3 days after an acute myocardial infarction. Auscultation reveals a new, loud holosystolic murmur at the cardiac apex radiating to the axilla, accompanied by acute severe pulmonary edema. Which mechanical complication should the nurse suspect?",
+    options: [
+      "Pericardial tamponade",
+      "Papillary muscle rupture causing acute mitral regurgitation",
+      "Right ventricular infarction",
+      "Massive pulmonary embolism"
+    ],
+    correct: 1,
+    rationale: "Ischemic necrosis of a papillary muscle 2–7 days post-MI can lead to papillary muscle rupture, resulting in acute severe mitral valve regurgitation. Blood regurgitates backward into the left atrium during systole, producing a new holosystolic murmur at the apex and flash pulmonary edema. Pericardial tamponade causes muffled heart sounds and JVD without a holosystolic murmur. Right ventricular infarction causes JVD and clear lungs. Pulmonary embolism causes acute right-sided strain and hypoxemia without an apical mitral murmur."
+  },
+  {
+    topic: 'SHOCK',
+    q: "When educating a client's family about the prognosis of cardiogenic shock, which statement by the critical care nurse accurately reflects current clinical evidence?",
+    options: [
+      "\"Cardiogenic shock carries the lowest mortality rate of all shock types if treated with IV fluids.\"",
+      "\"Cardiogenic shock has the highest mortality rate among shock syndromes—approximately 40%–65%—making emergent coronary revascularization critical for survival.\"",
+      "\"Once blood pressure is stabilized with vasopressors, full recovery of heart muscle function is guaranteed within 24 hours.\"",
+      "\"Prognosis is unaffected by the timing of percutaneous coronary intervention (PCI).\""
+    ],
+    correct: 1,
+    rationale: "Cardiogenic shock carries the highest mortality rate among all types of shock (historically around 67%, and currently 40%–65% even with modern therapies). Early revascularization (PCI or CABG) to restore myocardial blood flow is the most effective intervention to improve survival. It is the most lethal shock type, not the least. Myocardial necrosis is permanent, and survivors often experience chronic heart failure. Early PCI directly reduces mortality."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client receiving an intravenous infusion of cefazolin suddenly develops generalized flushing, urticaria, wheezing, and a blood pressure of 76/42 mm Hg. Which pathophysiologic mechanism is responsible for this client's acute hypotension?",
+    options: [
+      "Direct bacterial endotoxin-induced myocardial necrosis",
+      "IgE-mediated degranulation of mast cells and basophils releasing histamine and leukotrienes, causing massive vasodilation and capillary leak",
+      "Loss of sympathetic vasomotor tone from brainstem compression",
+      "Mechanical obstruction of the pulmonary outflow tract"
+    ],
+    correct: 1,
+    rationale: "Anaphylactic shock is a severe, immediate IgE-mediated hypersensitivity reaction (or non-IgE mast cell activation) that triggers massive release of histamine, leukotrienes, prostaglandins, and platelet-activating factor. These mediators cause profound peripheral vasodilation (decreased SVR) and increased capillary permeability (relative hypovolemia and angioedema). Endotoxins cause septic shock. Loss of sympathetic tone causes neurogenic shock. Pulmonary outflow obstruction causes obstructive shock."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A nurse in the emergency department is triaging a client who ate shellfish 10 minutes ago and now reports throat tightness, hoarseness, and audible inspiratory stridor. What is the nurse's first priority action?",
+    options: [
+      "Administer oral diphenhydramine 50 mg with a glass of water.",
+      "Administer intramuscular (IM) epinephrine 0.3–0.5 mg (1:1,000) into the mid-outer thigh and prepare for airway management.",
+      "Insert a 20-gauge peripheral IV and administer methylprednisolone 125 mg IV push.",
+      "Place the client in a supine Trendelenburg position and obtain a 12-lead ECG."
+    ],
+    correct: 1,
+    rationale: "Hoarseness and inspiratory stridor indicate rapidly progressing laryngeal edema, which can cause complete airway obstruction within minutes. Intramuscular epinephrine is the immediate first-line life-saving treatment to reverse bronchoconstriction, laryngeal edema, and vasodilation while preparing high-flow oxygen and emergent intubation. Never give oral medications to a client with dysphagia/laryngeal edema due to aspiration risk. Corticosteroids and antihistamines are secondary adjuncts with slow onset and never replace immediate epinephrine."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client experiencing severe anaphylactic shock fails to respond to two intramuscular doses of epinephrine and continues to have profound hypotension (68/38 mm Hg) and bradycardia. Upon reviewing the client's medication history, the nurse notes the client takes propranolol daily for migraines. Which medication should the nurse anticipate administering next?",
+    options: [
+      "Intravenous glucagon",
+      "Intravenous labetalol",
+      "Subcutaneous terbutaline",
+      "Intravenous furosemide"
+    ],
+    correct: 0,
+    rationale: "Beta-adrenergic blockers (such as propranolol) block beta-1 and beta-2 receptors, rendering the client refractory to epinephrine's inotropic, chronotropic, and bronchodilating effects. Glucagon activates adenylate cyclase independently of beta-receptors, increasing intracellular cyclic AMP to restore heart rate and myocardial contractility. Labetalol is another beta-blocker that would worsen refractory shock. Terbutaline relies on beta-2 receptors that are blocked by propranolol. Furosemide would worsen relative hypovolemia."
+  },
+  {
+    topic: 'SHOCK',
+    q: "Which client is at highest risk for developing anaphylactic shock during an elective surgical procedure?",
+    options: [
+      "A 54-year-old with a history of well-controlled hypertension taking lisinopril",
+      "A 29-year-old with spina bifida who has undergone multiple childhood surgeries and has a history of asthma",
+      "A 68-year-old with osteoarthritis taking daily acetaminophen",
+      "A 41-year-old with type 2 diabetes mellitus managed with metformin"
+    ],
+    correct: 1,
+    rationale: "Clients with spina bifida who have had repeated surgical exposures to medical devices have a high rate of latex sensitization, and a history of atopy/asthma significantly increases the risk of severe, fatal anaphylaxis. While ACE inhibitors can cause non-IgE bradykinin-mediated angioedema, a client with spina bifida and asthma carries the classic high-risk profile for perioperative IgE-mediated anaphylaxis. Osteoarthritis and diabetes alone are not primary risk factors for anaphylaxis."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client is successfully resuscitated from severe anaphylactic shock in the emergency department, and all cutaneous and respiratory symptoms have resolved. Why must the nurse advocate for continued inpatient observation for at least 4 to 24 hours rather than immediate discharge?",
+    options: [
+      "Epinephrine causes delayed renal failure that peaks 12 hours after injection.",
+      "Up to 20% of clients experience a biphasic (rebound) anaphylactic reaction hours after initial resolution without re-exposure to the allergen.",
+      "Corticosteroids require 24 hours of continuous cardiac monitoring due to risk of ventricular fibrillation.",
+      "Mast cells regenerate within 6 hours and automatically trigger sepsis."
+    ],
+    correct: 1,
+    rationale: "Anaphylaxis carries a risk of a biphasic reaction—a recurrence of life-threatening airway edema and hypotension occurring 4 to 24 hours after initial symptoms resolve, even without further antigen exposure. Corticosteroids (e.g., methylprednisolone) are given to help blunt this late-phase inflammatory response, and prolonged monitoring ensures rapid intervention if symptoms recur. Epinephrine does not cause delayed renal failure, corticosteroids do not cause ventricular fibrillation, and mast cells do not trigger sepsis."
+  },
+{
+    topic: 'SHOCK',
+    q: "A client admitted with severe acute pancreatitis has the following assessment findings: temperature 38.4°C (101.1°F), heart rate 106 bpm, respiratory rate 24 breaths/min, blood pressure 118/72 mm Hg, and WBC count 14,800/mm³. Blood cultures are negative. How should the nurse interpret these findings?",
+    options: [
+      "The client has developed bacteremia requiring immediate antifungal therapy.",
+      "The client meets the diagnostic criteria for SIRS triggered by a noninfectious insult.",
+      "The client is in the hypodynamic phase of septic shock.",
+      "The client has normal compensatory vital signs following abdominal pain."
+    ],
+    correct: 1,
+    rationale: "SIRS is diagnosed when a client exhibits two or more of the following criteria: temperature >38.0°C (100.4°F) or <36.0°C (96.8°F), heart rate >90 bpm, respiratory rate >20 breaths/min (or PaCO2 <32 mm Hg), and WBC >12,000/mm³, <4,000/mm³, or >10% immature bands. This client meets all four criteria due to acute pancreatitis—a classic noninfectious stressor. Without a suspected or confirmed infection, the condition is classified as SIRS rather than sepsis."
+  },
+  {
+    topic: 'SHOCK',
+    q: "Which statement by a nursing student accurately differentiates SIRS from sepsis?",
+    options: [
+      "\"SIRS only occurs in critically ill clients who have positive blood cultures.\"",
+      "\"Almost all clients with sepsis exhibit SIRS, but not all clients with SIRS have sepsis.\"",
+      "\"Sepsis is caused by tissue trauma, whereas SIRS is strictly caused by bacterial endotoxins.\"",
+      "\"SIRS involves hypotension refractory to fluids, while sepsis resolves without intervention.\""
+    ],
+    correct: 1,
+    rationale: "SIRS is a generalized, exaggerated inflammatory response to either infectious or noninfectious clinical insults (such as burns, trauma, ischemia, or pancreatitis). When SIRS is specifically triggered by a suspected or confirmed infection, it is termed sepsis. Therefore, nearly all septic clients meet SIRS criteria, but noninfectious SIRS is not sepsis."
+  },
+  {
+    topic: 'SHOCK',
+    q: "During the early (\"hot\") stage of SIRS, massive release of tumor necrosis factor-alpha (TNF-α), interleukins (IL-1, IL-6), and nitric oxide produces which pathophysiologic cascade?",
+    options: [
+      "Intense peripheral vasoconstriction, increased systemic vascular resistance (SVR), and bradycardia",
+      "Widespread vasodilation, increased capillary permeability, interstitial edema, and relative hypovolemia",
+      "Decreased myocardial oxygen consumption and reduced cardiac output",
+      "Immediate hypercoagulability without endothelial damage"
+    ],
+    correct: 1,
+    rationale: "Proinflammatory cytokines (TNF-α, IL-1, IL-6) and nitric oxide cause widespread vascular endothelial injury, systemic vasodilation (decreased SVR), and increased microvascular permeability (\"leaky capillary syndrome\"). Plasma extravasates into the interstitial space, causing generalized edema and relative hypovolemia despite an initially elevated cardiac output."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A 72-year-old client receiving chemotherapy for leukemia has an absolute neutrophil count of 350/mm³ and is being monitored for SIRS and sepsis. Which nursing assessment finding is most critical to report immediately?",
+    options: [
+      "Absence of purulent drainage at the central venous catheter exit site",
+      "A new onset of restlessness, confusion, and respiratory rate of 24 breaths/min with a temperature of 35.7°C (96.3°F)",
+      "A blood glucose level of 108 mg/dL after breakfast",
+      "Warm, dry skin with a heart rate of 84 bpm"
+    ],
+    correct: 1,
+    rationale: "Elderly and immunosuppressed/neutropenic clients frequently cannot mount a classic fever or form purulent exudate due to impaired leukocyte function. Instead, they often present with hypothermia (<36.0°C), tachypnea (>20 breaths/min), and subtle acute changes in mentation (restlessness, confusion), which require immediate intervention."
+  },
+  {
+    topic: 'SHOCK',
+    q: "Which nursing intervention is a primary goal when caring for a client in the hypermetabolic phase of SIRS?",
+    options: [
+      "Restricting all protein and enteral intake to rest the gastrointestinal tract",
+      "Minimizing cellular oxygen demand by treating fever and pain promptly",
+      "Administering hypotonic IV fluids to draw fluid out of the interstitial space",
+      "Avoiding supplemental oxygen unless SpO2 drops below 85%"
+    ],
+    correct: 1,
+    rationale: "SIRS induces a severe hypermetabolic state that dramatically increases oxygen consumption (VO2). Core nursing management priorities include maximizing oxygen delivery and limiting known metabolic stressors such as fever, pain, and agitation to reduce tissue oxygen demand, alongside early nutritional support and intravascular volume maintenance."
+  },
+  {
+    topic: 'SHOCK',
+    q: "The nurse reviews serial laboratory results for a client admitted with SIRS secondary to extensive thermal burns. Which characteristic of C-reactive protein (CRP) makes it useful for monitoring this client?",
+    options: [
+      "CRP is specific exclusively to Gram-negative bacterial infections.",
+      "CRP rises within a few hours of inflammation or infection and falls rapidly once the process subsides.",
+      "CRP remains permanently elevated for 6 months after an inflammatory insult.",
+      "CRP directly measures arterial oxygen-carrying capacity."
+    ],
+    correct: 1,
+    rationale: "Produced by the liver, C-reactive protein (CRP) rises within a few hours after tissue injury, inflammation, or infection—often preceding fever or pain—and declines rapidly as inflammation resolves. While nonspecific to a single disease, trending CRP helps evaluate whether the systemic inflammatory response is worsening or subsiding."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A pediatric nurse is screening a 4-year-old child in the emergency department for SIRS. How do pediatric SIRS diagnostic criteria differ from adult criteria?",
+    options: [
+      "Children do not exhibit leukocyte abnormalities during SIRS.",
+      "Pediatric SIRS requires an abnormal temperature or abnormal leukocyte count as one of the two criteria.",
+      "Heart rate and respiratory rate are excluded entirely from pediatric assessments.",
+      "Children must have a systolic blood pressure below 60 mm Hg to meet SIRS criteria."
+    ],
+    correct: 1,
+    rationale: "Because tachycardia and tachypnea are common nonspecific responses to fear, pain, or mild illness in children, pediatric SIRS criteria stipulate that at least one of the two required criteria must be an abnormal body temperature or an abnormal leukocyte (WBC) count."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client with urosepsis received 30 mL/kg of isotonic crystalloids over the past 2 hours. Current vital signs and labs show: BP 82/46 mm Hg (MAP 58 mm Hg), HR 124 bpm, and serum lactate 3.8 mmol/L. How is this client's condition classified?",
+    options: [
+      "Uncomplicated bacteremia",
+      "Noninfectious SIRS",
+      "Septic shock",
+      "Compensated hypovolemic shock"
+    ],
+    correct: 2,
+    rationale: "Under Sepsis-3 consensus definitions, septic shock is a subset of sepsis characterized by persistent hypotension requiring vasopressors to maintain a MAP ≥ 65 mm Hg AND a serum lactate level > 2 mmol/L (> 18 mg/dL) despite adequate volume resuscitation."
+  },
+  {
+    topic: 'SHOCK',
+    q: "Which hemodynamic and physical assessment profile is characteristic of the early (\"warm\" / hyperdynamic) phase of septic shock?",
+    options: [
+      "Cool, clammy skin; narrow pulse pressure; low cardiac output (CO); high SVR; SvO2 52%",
+      "Warm, flushed skin; full, bounding pulses; wide pulse pressure; elevated CO/CI; low SVR; SvO2 82%",
+      "Bradycardia; elevated pulmonary artery occlusion pressure (PAOP); jugular venous distention",
+      "Mottled extremities; anuria; absent peripheral pulses; severe hypothermia"
+    ],
+    correct: 1,
+    rationale: "During the early hyperdynamic (\"warm\") phase of septic shock, massive cytokine-induced vasodilation lowers SVR, causing diastolic pressure to drop and widening pulse pressure. Compensatory sympathetic stimulation increases heart rate and CO/CI, producing warm, flushed skin and bounding pulses. Mixed venous oxygen saturation (SvO2) is abnormally elevated (>70%) due to microvascular shunting and impaired cellular oxygen extraction. The other options reflect the late hypodynamic (\"cold\") phase or different shock states."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client arrives in the emergency department with suspected septic shock from pneumonia (BP 84/50 mm Hg, lactate 4.6 mmol/L). Which sequence of interventions aligns with the Surviving Sepsis Campaign Hour-1 Bundle?",
+    options: [
+      "Administer norepinephrine → draw blood cultures → infuse 30 mL/kg crystalloid → give antibiotics",
+      "Measure serum lactate → obtain two sets of blood cultures → administer broad-spectrum IV antibiotics → begin 30 mL/kg crystalloid resuscitation",
+      "Infuse 30 mL/kg crystalloid → wait for culture sensitivities → administer narrow-spectrum antibiotics",
+      "Administer IV hydrocortisone → insert urinary catheter → obtain chest X-ray → measure lactate"
+    ],
+    correct: 1,
+    rationale: "The Hour-1 Sepsis Bundle prioritizes: (1) measuring serum lactate, (2) obtaining at least two sets of blood cultures (aerobic and anaerobic) prior to antimicrobials (without delaying therapy >45 minutes), (3) administering empiric broad-spectrum IV antibiotics within 1 hour, and (4) infusing 30 mL/kg of isotonic crystalloids for hypotension or lactate ≥ 4 mmol/L. Vasopressors are initiated if hypotension persists during or after fluid resuscitation."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client in septic shock remains hypotensive (MAP 56 mm Hg) after receiving 30 mL/kg of Lactated Ringer's solution. Which vasoactive medication should the nurse anticipate administering as the first-line agent?",
+    options: [
+      "Dopamine",
+      "Norepinephrine",
+      "Nitroglycerin",
+      "Dobutamine"
+    ],
+    correct: 1,
+    rationale: "Norepinephrine is the recommended first-line vasopressor for septic shock because its potent alpha-1-adrenergic vasoconstriction restores SVR and MAP (≥ 65 mm Hg) with less risk of tachyarrhythmias than dopamine. Vasopressin (0.03 units/min) may be added as a second-line adjunct (as endogenous ADH levels are paradoxically depleted in sepsis), and dobutamine is reserved for persistent hypoperfusion caused by myocardial dysfunction."
+  },
+  {
+    topic: 'SHOCK',
+    q: "Which pathophysiologic triad explains why clients with severe sepsis and septic shock frequently develop widespread microvascular thrombosis and tissue ischemia?",
+    options: [
+      "Decreased capillary permeability, excessive fibrinolysis, and vasospasm",
+      "Activation of inflammation, activation of coagulation, and impairment of fibrinolysis",
+      "Suppression of cytokines, platelet destruction, and systemic vasoconstriction",
+      "Increased antithrombin III, enhanced protein C activity, and hemodilution"
+    ],
+    correct: 1,
+    rationale: "Severe sepsis triggers three integrated responses: activation of inflammation, activation of the coagulation cascade (via tissue factor and endothelial injury), and impairment of fibrinolysis (mediated by plasminogen activator inhibitor-1 [PAI-1] and reduced activated protein C). This prevents clot breakdown, leading to diffuse microthrombi, microvascular hypoperfusion, and organ hypoxia."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client in the ICU with septic shock has had a central venous catheter in place for 9 days, and the insertion site is erythematous with purulent drainage. What is the nurse's priority action regarding source control?",
+    options: [
+      "Apply antibiotic ointment over the dressing and document the finding.",
+      "Draw blood cultures solely from the infected lumen and leave the catheter in place.",
+      "Collaborate with the provider to remove the infected catheter and send the catheter tip for culture.",
+      "Flush the catheter vigorously with normal saline to clear the drainage."
+    ],
+    correct: 2,
+    rationale: "Prompt source control is essential in sepsis management. Potentially infected invasive devices (central lines, arterial lines, urinary catheters) must be removed promptly and cultured alongside percutaneous blood cultures to eliminate the ongoing microbial reservoir."
+  },
+  {
+    topic: 'SHOCK',
+    q: "When managing metabolic and acid-base derangements in a client with septic shock (arterial pH 7.22, serum lactate 4.4 mmol/L, blood glucose 236 mg/dL), which prescription should the nurse question?",
+    options: [
+      "Initiate an IV regular insulin infusion to maintain blood glucose between 140 and 180 mg/dL.",
+      "Monitor point-of-care blood glucose every 1 hour while on the insulin infusion.",
+      "Administer IV sodium bicarbonate boluses to correct lactic acidemia.",
+      "Repeat serum lactate measurement within 2 to 4 hours to evaluate resuscitation response."
+    ],
+    correct: 2,
+    rationale: "Surviving Sepsis Campaign guidelines specifically advise against administering sodium bicarbonate to improve hemodynamics or reduce vasopressor requirements in hypoperfusion-induced lactic acidemia when arterial pH ≥ 7.15. Bicarbonate can cause sodium/fluid overload, rebound intracellular acidosis, and decreased ionized calcium. Maintaining blood glucose < 180 mg/dL (140–180 mg/dL) via q1h-monitored IV insulin is evidence-based."
+  },
+  {
+    topic: 'SHOCK',
+    q: "Why does the critical care nurse advocate for initiating early enteral nutrition within 24 to 48 hours of admission for a hemodynamically stabilized client with septic shock?",
+    options: [
+      "Enteral feeding completely eliminates the need for IV antimicrobial therapy.",
+      "Early enteral nutrition preserves intestinal mucosal barrier integrity and prevents bacterial translocation.",
+      "Parenteral nutrition is contraindicated in all ICU clients due to hyperglycemia.",
+      "Enteral feedings directly reverse systemic vasodilation within 6 hours."
+    ],
+    correct: 1,
+    rationale: "Splanchnic hypoperfusion during shock damages the intestinal mucosa, allowing enteric Gram-negative bacteria and endotoxins to translocate into the lymphatic and systemic circulations. Initiating early enteral nutrition within 24–48 hours nourishes enterocytes, preserves the gut barrier, and reduces secondary infection risk by 30%–40%."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A nurse on a medical-surgical unit uses the quickSOFA (qSOFA) tool to screen a client with suspected pneumonia for sepsis-related organ dysfunction. Which combination of findings constitutes a positive qSOFA screen?",
+    options: [
+      "Temperature 38.5°C, HR 98 bpm, WBC 13,500/mm³",
+      "Respiratory rate 24 breaths/min, new-onset confusion (GCS 13), and systolic BP 96 mm Hg",
+      "Serum lactate 1.4 mmol/L, urine output 45 mL/hr, and MAP 72 mm Hg",
+      "Platelet count 160,000/mm³, bilirubin 0.9 mg/dL, and HR 102 bpm"
+    ],
+    correct: 1,
+    rationale: "Outside the ICU, a positive qSOFA screen requires 2 or more of the following 3 clinical criteria: (1) respiratory rate ≥ 22 breaths/min, (2) altered mentation (GCS < 15), and (3) systolic BP ≤ 100 mm Hg. Option A lists SIRS criteria rather than qSOFA."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A family asks the ICU nurse about the prognosis of their 76-year-old father who has progressed from severe sepsis to septic shock requiring high-dose norepinephrine. Which response is most accurate?",
+    options: [
+      "\"Because he is on vasopressors, his mortality risk is less than 5%.\"",
+      "\"Septic shock carries a high mortality rate of approximately 40%–50%, especially with advanced age, so our team is aggressively supporting his organs every hour.\"",
+      "\"Once antibiotics are started, blood pressure returns to normal within 30 minutes in almost all cases.\"",
+      "\"Prognosis depends solely on whether his fever stays below 38.0°C.\""
+    ],
+    correct: 1,
+    rationale: "While severe sepsis carries an estimated mortality rate of 15%–29%, progression to septic shock increases mortality to roughly 40%–50%, with higher risks in older adults and those with chronic comorbidities. Honest, compassionate communication paired with aggressive bundle implementation is essential."
+  },
+  {
+    topic: 'SHOCK',
+    q: "Which clinical scenario best illustrates secondary Multiorgan Dysfunction Syndrome (MODS) rather than primary MODS?",
+    options: [
+      "A client develops acute respiratory failure immediately after aspirating gastric contents during a seizure.",
+      "A client develops acute fulminant hepatic failure 24 hours after an intentional acetaminophen overdose.",
+      "A client develops ARDS, acute kidney injury, and coagulopathy 8 days after surviving severe necrotizing pancreatitis and septic shock.",
+      "A client develops myocardial contusion and pulmonary edema immediately following blunt chest trauma."
+    ],
+    correct: 2,
+    rationale: "Primary MODS results directly and rapidly from an initial organ-specific insult (e.g., aspiration, drug toxicity, direct trauma). Secondary MODS develops days later (typically 7–10 days post-insult) as a consequence of an uncontrolled systemic host inflammatory response (SIRS/sepsis) damaging organs remote from the original injury (\"two-hit hypothesis\")."
+  },
+  {
+    topic: 'SHOCK',
+    q: "In the pathogenesis of secondary MODS, how does Myocardial Depressant Factor (MDF) contribute to cardiovascular collapse?",
+    options: [
+      "It stimulates excessive beta-1 receptor upregulation, causing severe hypertension.",
+      "Released from the ischemic pancreas and spleen, MDF exerts a negative inotropic effect that reduces ventricular contractility.",
+      "It promotes rapid fibrinolysis, dissolving protective coronary clots.",
+      "It increases systemic vascular resistance by constricting renal arterioles."
+    ],
+    correct: 1,
+    rationale: "During prolonged splanchnic hypoperfusion and lysosomal cellular damage (as in pancreatitis, SIRS, and MODS), the pancreas and spleen release Myocardial Depressant Factor (MDF). Together with TNF-α and lactic acidosis, MDF directly depresses myocardial contractility, leading to biventricular dilation, decreased ejection fraction, and vasopressor-dependent heart failure."
+  },
+  {
+    topic: 'SHOCK',
+    q: "When assessing a critically ill client for early organ-specific manifestations of MODS, which cluster of findings indicates gastrointestinal and hepatic dysfunction?",
+    options: [
+      "PaO2/FiO2 ratio of 210 mm Hg and bilateral pulmonary infiltrates",
+      "Intolerance to enteral feedings with high gastric residuals, absent bowel sounds, hypoglycemia, and rising bilirubin (>4 mg/dL)",
+      "Urine output of 15 mL/hr and serum creatinine of 3.4 mg/dL",
+      "Mixed venous oxygen saturation (SvO2) of 78% and widened pulse pressure"
+    ],
+    correct: 1,
+    rationale: "The earliest clinical sign of GI dysfunction in MODS is intolerance to enteral feedings (abdominal distention, high gastric residual volumes, paralytic ileus). Early hepatic dysfunction manifests with hypoglycemia (due to impaired gluconeogenesis/glycogenolysis), followed by jaundice, hyperbilirubinemia (>4 mg/dL), elevated AST/ALT, prolonged PT, and hypoalbuminemia."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client with septic shock and MODS develops petechiae on the chest, oozing blood from central line puncture sites, and hematuria. Which laboratory profile confirms Disseminated Intravascular Coagulation (DIC)?",
+    options: [
+      "Platelets 380,000/mm³, PT 11 seconds, fibrinogen 420 mg/dL, negative D-dimer",
+      "Platelets 54,000/mm³, prolonged PT and aPTT, fibrinogen 110 mg/dL, elevated D-dimer",
+      "Platelets 210,000/mm³, INR 1.0, elevated factor VIII, normal aPTT",
+      "Hemoglobin 15.2 g/dL, WBC 8,500/mm³, INR 1.1, elevated fibrinogen"
+    ],
+    correct: 1,
+    rationale: "DIC is a consumptive coagulopathy triggered by widespread endothelial injury and systemic inflammation. Simultaneous microvascular clotting and accelerated fibrinolysis consume platelets and clotting factors, resulting in thrombocytopenia (<100,000/mm³), prolonged PT/INR and aPTT, decreased fibrinogen (<200 mg/dL), and markedly elevated D-dimer / fibrin degradation products."
+  },
+  {
+    topic: 'SHOCK',
+    q: "The lungs are typically the first organ system to fail in MODS, manifesting as Acute Respiratory Distress Syndrome (ARDS). Which mechanical ventilation strategy should the nurse anticipate to prevent ventilator-induced lung injury?",
+    options: [
+      "High tidal volumes (10–12 mL/kg) with zero PEEP",
+      "Low tidal volumes (6 mL/kg of predicted body weight), PEEP, and maintaining plateau pressure <30 cm H2O",
+      "Maintaining the client strictly supine with FiO2 at 100% for 72 hours",
+      "Hyperventilating the client to keep PaCO2 below 25 mm Hg"
+    ],
+    correct: 1,
+    rationale: "ARDS causes alveolar-capillary leak, surfactant loss, and noncardiogenic pulmonary edema. Lung-protective ventilation—using low tidal volumes (6 mL/kg predicted body weight), positive end-expiratory pressure (PEEP) to recruit collapsed alveoli, keeping end-inspiratory plateau pressures <30 cm H2O, and utilizing prone positioning—reduces barotrauma/volutrauma and improves survival."
+  },
+  {
+    topic: 'SHOCK',
+    q: "A client in MODS develops oliguric acute kidney injury (AKI) with a urine output of 10 mL/hr, serum potassium of 6.4 mEq/L, severe metabolic acidosis, and hemodynamic instability requiring norepinephrine. Which renal replacement therapy is most appropriate?",
+    options: [
+      "Rapid infusion of 2,000 mL of Lactated Ringer's solution",
+      "Continuous Renal Replacement Therapy (CRRT)",
+      "High-dose oral spironolactone",
+      "Intermittent hemodialysis at a rapid blood flow rate of 450 mL/min"
+    ],
+    correct: 1,
+    rationale: "In hemodynamically unstable MODS clients who cannot tolerate the rapid fluid shifts of standard intermittent hemodialysis, Continuous Renal Replacement Therapy (CRRT) gently and continuously removes fluid, corrects severe electrolyte imbalances (hyperkalemia), and clears metabolic waste without precipitating further hypotension."
+  },
+  {
+    topic: 'SHOCK',
+    q: "The ICU nurse calculates a client's Sequential Organ Failure Assessment (SOFA) score and notes progressive failure of three organ systems (respiratory, cardiovascular, and renal) persisting for 5 days. What is the client's prognosis?",
+    options: [
+      "Mortality risk is approximately 10%–15% with full recovery expected within 48 hours.",
+      "Mortality risk is 45%–55% and decreases with each additional day of organ support.",
+      "Mortality risk approaches 80%–100% when three or more organ systems fail for more than 4 days.",
+      "The SOFA score only measures infection severity and does not correlate with mortality."
+    ],
+    correct: 2,
+    rationale: "The SOFA score evaluates dysfunction across six organ systems (respiratory, cardiovascular, hepatic, coagulation, renal, and neurologic) and predicts ICU mortality. Mortality in MODS correlates directly with the number and duration of failing organs: failure of ≥ 2 organs carries a 45%–55% mortality rate, ≥ 3 organs carries an ~80% mortality rate, and failure of ≥ 3 organ systems for longer than 4 days approaches 100% mortality."
+  },
+  {
+    topic: 'SHOCK',
+    q: "Which set of collaborative and nursing interventions represents comprehensive, evidence-based care for a client with MODS in the ICU?",
+    options: [
+      "Strict hand hygiene and VAP, CLABSI, and CAUTI prevention bundles; proton pump inhibitors and VTE prophylaxis; early goals-of-care discussion within 72 hours; and minimizing oxygen demand by treating pain and fever",
+      "Continuous neuromuscular blockade and deep sedation throughout the entire ICU stay to prevent ventilator dyssynchrony",
+      "Withholding enteral nutrition and avoiding all prophylactic anticoagulation until all organ systems normalize",
+      "Maintaining flat supine positioning and restricting fluid intake regardless of mean arterial pressure"
+    ],
+    correct: 0,
+    rationale: "Management of MODS focuses on preventing secondary infections via strict asepsis and care bundles, preventing stress ulcers and DVT/VTE, minimizing oxygen demand, and holding early family meetings within 72 hours of ICU admission to clarify goals of care and prognosis. Prolonged deep sedation and neuromuscular blockade are avoided whenever possible because they prolong mechanical ventilation, increase ICU delirium/weakness, and worsen outcomes."
   },       
 ];
 
